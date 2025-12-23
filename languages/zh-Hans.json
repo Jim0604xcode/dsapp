@@ -1,0 +1,9 @@
+{
+  "NSMicrophoneUsageDescription": "允许 Deep Soul 访问您的麦克风用于录音",
+  "NSFaceIDUsageDescription": "允许 Deep Soul 使用面容 ID 进行安全验证",
+  "NSPhotoLibraryUsageDescription": "应用需要访问您的照片以便与朋友分享",
+  "NSContactsUsageDescription": "允许 Deep Soul 访问您的联系人以便使用分享功能",
+  "NSCameraUsageDescription": "允许 Deep Soul 访问您的相机以便拍照",
+  "NSLocationWhenInUseUsageDescription": "允许 Deep Soul 访问您的位置以便使用附近功能",
+  "NSUserTrackingUsageDescription": "此标识符将用于向您提供个性化广告"
+}

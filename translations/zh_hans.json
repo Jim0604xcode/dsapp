@@ -1,0 +1,1838 @@
+{
+  "common": {
+    "language": {
+      "title": "选择您的语言",
+      "zh_hk": "繁體中文",
+      "en": "English",
+      "zh_hans": "简体中文"
+    },
+    "button": {
+      "reminder": "提醒",
+      "cancel": "取消",
+      "select": "选择",
+      "mutli_select": "请选择",
+      "confirm": "确认",
+      "close": "关闭",
+      "read": "阅读",
+      "add": "新增",
+      "open": "打开",
+      "invite": "邀请"
+    },
+    "input": {
+      "placeholder": "请输入",
+      "must_input": "必填栏位",
+      "placeholderSearch": "搜索",
+      "requiredSymbol": "*"
+    },
+    "select": {
+      "placeholder": "请选择"
+    },
+    "ui": {
+      "notReady": "即将推出"
+    },
+    "emptyList": {
+      "title": "对不起! 没有资料"
+    },
+    "initializationService": {
+      "lifeMoment": "生活点滴",
+      "lifeTrajectory": "人生轨迹"
+    },
+    "moreoptions": {
+      "manageUser": "用户管理",
+      "edit": "编辑",
+      "delete": "删除",
+      "resend": "重新发送邀请",
+      "inheritorShareToFd": "分享传承人邀请"
+    },
+    "refresh": "正在刷新...",
+    "ageUnit": "岁",
+    "link": "链接已复制",
+    "errorAtContactUs": "无法打开电子邮件，请确保您的设备上已安装邮件应用程序。",
+    "errorAtRoot": "应用已阻止运行。",
+    "errorTitleAtRoot": "检测到设备越狱，请使用安全的设备运行应用程式。",
+    "inheritorShareToFdMsg": "{{receiver_name}}先生/小姐你好, {{sender_name}}选择你作为他的 Deep Soul App 帐号传承人, 倘若{{sender_name}}发生任何不测, 你即可开启{{sender_name}}在DS帐号记下的人生经歴、思想信念、生死安排意愿...等, 如果想了解更多, 请与{{sender_name}}联络, 透过下面的链接下载Deep Soul App (亦可透过Apple App store 或Google Play 自行下载) 同意传承人邀请。",
+    "inheritorShareToFdTitle": "传承人邀请",
+    "inheritorShareToFdAlert": {
+      "title": "分享传承人邀请",
+      "message": "您可以分享传承人邀请给{{receiver_name}}，请点击下面的按钮。"
+    }
+  },
+  "authgear": {
+    "biometric": {
+      "ios": {
+        "localizedReason": "使用 Face ID 或 Touch ID 进行身份验证"
+      },
+      "android": {
+        "title": "生物识别登录",
+        "subtitle": "使用指纹或面部识别",
+        "description": "请验证您的身份以继续",
+        "negativeButtonText": "取消"
+      }
+    }
+  },
+  "finalChapter": {
+    "readonly": {
+      "organsDonorEmptyTitle": "死者對捐赠器官的意願",
+      "palliativeCareEmptyTitle": "死者對安寧照護的意願",
+      "medicalPreferenceEmptyTitle": "死者對預設醫療指示的意願",
+      "enduringPowerOfAttorneyEmptyTitle": "死者對訂立持久授權書的意願",
+      "ceremonyPreferenceEmptyTitle": "死者對葬禮儀式的意願",
+      "coffinEmptyTitle": "死者對棺木的意願",
+      "funeralEmptyTitle": "死者對殯葬方式的意願",
+      "ashesEmptyTitle": "死者對骨灰處理的意願"
+    },
+    "arrange": {
+      "AGREE": "同意",
+      "NOT_YET": "尚未决定",
+      "NOT_AGREE": "不同意",
+      "DID": "做了",
+      "NOT_DID": "未做",
+      "CUSTOM": "自订选项"
+    },
+    "main": {
+      "header": "最终章",
+      "caption": "「谈生论死，人之常情」避免至亲在你离世时不知所措，现在就记录你的临终意愿，让他们能按照你的意愿进行安排，不留遗憾。",
+      "caption_href_n": "了解更多",
+      "learnMore": "更多相关信息："
+    },
+    "palliativeCare": {
+      "header": "安宁照护",
+      "header_r": "储存",
+      "caption": "安宁照护是一种专注于减轻晚期疾病患者痛苦、提高生活质量的全人关怀。",
+      "caption_href": "https://656carer.com/tips/?taxonomy=stage-carer-section&name=e0022",
+      "form_field1": "您对安宁照护安排为",
+      "form_field2": "备注",
+      "form_field3": "最后更新日期",
+      "form_field4": "联络机构",
+      "select1": "同意",
+      "select2": "不同意",
+      "select3": "尚未决定"
+    },
+    "medicalPreference": {
+      "header": "预设医疗指示",
+      "header_r": "储存",
+      "caption": "预设医疗指示是指在未来医疗情况下，患者预先指定其希望或不希望接受的医疗措施。",
+      "caption_href": "https://www.healthbureau.gov.hk/cn/press_and_publications/otherinfo/241100_adlto/index.html",
+      "form_field1": "您对预设医疗指示安排为",
+      "form_field2": "备注",
+      "form_field3": "最后更新日期",
+      "select1": "做了",
+      "select2": "未做",
+      "select3": "尚未决定"
+    },
+    "enduringPowerOfAttorney": {
+      "header": "订立持久授权书",
+      "header_r": "储存",
+      "caption": "订立持久授权书是指授权某人代表自己在健康或财务事务上做决定的法律文件，即使自己失去行为能力。",
+      "caption_href": "https://www.doj.gov.hk/tc/archive/enduring_powers_of_attorney.html",
+      "form_field1": "您对订立持久授权书的安排为",
+      "form_field2": "备注",
+      "form_field3": "最后更新日期",
+      "select1": "做了",
+      "select2": "未做",
+      "select3": "尚未决定"
+    },
+    "ceremonyPreference": {
+      "header": "葬礼仪式",
+      "header_r": "储存",
+      "caption": "葬礼仪式是用来纪念和告别亡者。",
+      "caption_href": "https://www.fehd.gov.hk/tc_chi/cc/die_todo_c.pdf",
+      "form_field1": "您对葬礼仪式的安排为",
+      "form_field2": "备注",
+      "form_field3": "最后更新日期",
+      "select1": "佛教",
+      "select1_href": "https://eternalhse.hk/%E9%81%93%E6%95%99%E5%96%AA%E7%A6%AE%E8%88%87%E4%BD%9B%E6%95%99%E5%96%AA%E7%A6%AE%E7%9A%84%E5%88%86%E5%88%A5/",
+      "select2": "道教",
+      "select2_href": "https://memorialpark.hk/%E9%81%93%E6%95%99%E7%9A%84%E5%96%AA%E8%91%AC%E7%A6%AE%E5%84%80%E6%B5%81%E7%A8%8B/",
+      "select3": "基督教",
+      "select3_href": "https://whitelily.com.hk/tc/services/funeral-arrangements/",
+      "select4": "尚未决定",
+      "select5": "自订选项"
+    },
+    "coffin": {
+      "header": "棺木",
+      "header_r": "储存",
+      "caption": "棺木的选择可以从需求、预算以及文化或宗教习俗考虑。",
+      "caption_href": "https://whitelily.com.hk/tc/resources/%e5%85%a8%e9%9d%a2%e4%ba%86%e8%a7%a3%e5%b8%82%e5%a0%b4%e4%b8%8a%e4%b8%8d%e5%90%8c%e6%a3%ba%e6%9c%a8%e7%a8%ae%e9%a1%9e%e3%80%81%e5%83%b9%e9%8c%a2%e8%88%87%e9%81%b8%e8%b3%bc%e9%87%8d%e9%bb%9e/",
+      "form_field1": "您对棺木的安排为",
+      "form_field2": "备注",
+      "form_field3": "最后更新日期",
+      "select1": "中式",
+      "select1_href": "https://whitelily.com.hk/tc/resources/%e5%85%a8%e9%9d%a2%e4%ba%86%e8%a7%a3%e5%b8%82%e5%a0%b4%e4%b8%8a%e4%b8%8d%e5%90%8c%e6%a3%ba%e6%9c%a8%e7%a8%ae%e9%a1%9e%e3%80%81%e5%83%b9%e9%8c%a2%e8%88%87%e9%81%b8%e8%b3%bc%e9%87%8d%e9%bb%9e/",
+      "select2": "西式",
+      "select2_href": "https://whitelily.com.hk/tc/resources/%e5%85%a8%e9%9d%a2%e4%ba%86%e8%a7%a3%e5%b8%82%e5%a0%b4%e4%b8%8a%e4%b8%8d%e5%90%8c%e6%a3%ba%e6%9c%a8%e7%a8%ae%e9%a1%9e%e3%80%81%e5%83%b9%e9%8c%a2%e8%88%87%e9%81%b8%e8%b3%bc%e9%87%8d%e9%bb%9e/",
+      "select3": "环保",
+      "select3_href": "https://funeralservices.tungwahcsd.org/eco-coffins",
+      "select4": "尚未决定",
+      "select5": "自订选项"
+    },
+    "funeral": {
+      "header": "殡葬方式",
+      "header_r": "储存",
+      "caption": "安排告别仪式的方法，包括土葬、火葬处理。",
+      "caption_href": "https://christfuneral.org/%e7%81%ab%e5%8c%96%e3%80%81%e5%9c%9f%e8%91%ac%e3%80%81%e6%b5%b7%e8%91%ac%ef%bc%9a%e9%a6%99%e6%b8%af%e6%ae%af%e5%84%80%e7%9a%84%e9%81%b8%e6%93%87%e8%88%87%e7%a6%81%e5%bf%8c%e5%85%a8%e8%a7%a3%e6%9e%90/2025/02",
+      "form_field1": "您对殡葬方式安排为",
+      "form_field2": "备注",
+      "form_field3": "最后更新日期",
+      "select1": "火葬",
+      "select1_href": "https://zh.wikipedia.org/zh-tw/%E7%81%AB%E8%91%AC",
+      "select2": "土葬",
+      "select2_href": "https://www.fehd.gov.hk/tc_chi/cc/land.html",
+      "select3": "尚未决定",
+      "select4": "自订选项"
+    },
+    "ashes": {
+      "header": "骨灰处理",
+      "header_r": "储存",
+      "caption": "指对火化后遗留下来的骨灰进行储存、安放或散播的过程",
+      "caption_href": "https://www.peacefulhome.org.hk/copy-of-3",
+      "form_field1": "您对骨灰处理的安排为",
+      "form_field2": "备注",
+      "form_field3": "最后更新日期",
+      "select1": "骨灰龛",
+      "select1_href": "https://www.fehd.gov.hk/tc_chi/cc/about_niche.html",
+      "select2": "纪念花园撒灰",
+      "select2_href": "https://www.fehd.gov.hk/tc_chi/cc/ashes.html",
+      "select3": "海上撒灰",
+      "select3_href": "https://www.greenburial.gov.hk/tc/scattering-cremains-sea/intro.html",
+      "select4": "造骨灰戒指",
+      "select4_href": "https://www.algordanza.com.hk/zh-hk/algordanza-memorial-diamonds",
+      "select5": "尚未决定",
+      "select6": "自订选项"
+    }
+  },
+  "setting": {
+    "profile_update": {
+      "header": "个人资料",
+      "before_use": "开始使用前，请先编辑您的个人资料。",
+      "call_at": "称谓",
+      "mr": "先生",
+      "miss": "女士",
+      "last_name": "名字",
+      "first_name": "姓氏",
+      "nick_name": "昵称",
+      "birthday": "生日",
+      "success": "个人资料已成功更新",
+      "failTitle": "错误",
+      "fail": "更新个人资料失败，请稍后再试"
+    },
+    "profile": {
+      "header": "生命管理",
+      "tabbar-l": "生前规划",
+      "tabbar-r": "小程序",
+      "caption1": "生命规划",
+      "caption2": "谈生论死，人之常情。",
+      "caption3": "个人探索",
+      "caption4": "先天性格",
+      "lifePlanTitle1": "秘密基地",
+      "lifePlanTitle2": "健康监察",
+      "lifePlanTitle3": "有话同佢讲",
+      "lifePlanTitle4": "人生总结表",
+      "lifePlanTitle5": "遗爱人间",
+      "lifePlanTitle6": "最终章",
+      "lifePlanTitle7": "人生经历",
+      "lifePlanSubTitle1": "多重解锁工程",
+      "lifePlanSubTitle2": "记录健康变化,自我提醒",
+      "lifePlanSubTitle3": "延迟告白、人生四道",
+      "lifePlanSubTitle4": "自我人生反思及评价",
+      "lifePlanSubTitle5": "把最珍贵的留给....",
+      "lifePlanSubTitle6": "人生最终章规划",
+      "personalExplorationTitle1": "自觉性情",
+      "personalExplorationTitle2": "爱好",
+      "personalExplorationTitle3": "擅长/弱项",
+      "personalExplorationTitle4": "心愿",
+      "personalExplorationTitle5": "理想/梦想",
+      "personalExplorationTitle6": "先天性格",
+      "personalExplorationTitle7": "后天信念",
+      "personalityTitle1": "星座",
+      "personalityTitle2": "生肖",
+      "personalityTitle3": "16型人格",
+      "personalityTitle4": "九型人格",
+      "personalityTitle5": "血型分析",
+      "personalityTitle6": "DNA分析",
+      "personalityTitle7": "指纹密码"
+    },
+    "user_setting": {
+      "main": {
+        "header": "设定",
+        "cate1": "发文设定",
+        "cate1ls1": "生活点滴自订类别",
+        "cate1ls2": "可浏览用户",
+        "cate1ls3": "人生轨迹自订类别",
+        "cate2": "你的帐号",
+        "cate2ls1": "生物辨识登入",
+        "cate2ls2": "通知",
+        "cate2ls3": "重设登入密码",
+        "cate2ls4": "更改电话号码",
+        "cate3": "更多资讯和支援",
+        "cate3ls1": "语言",
+        "cate3ls2": "服务条款",
+        "cate3ls3": "隐私权政策",
+        "cate3ls4": "联系我们",
+        "cate3ls5": "关于我们",
+        "cate4ls1": "删除帐号",
+        "cate4ls2": "登出",
+        "versionNumber": "版本号"
+      },
+      "lunchPostSetting": {},
+      "account": {},
+      "moreInfoSupport": {},
+      "deleteAccount": {
+        "title": "删除帐号",
+        "message": "你确定要删除帐号吗？",
+        "confirm": "确定",
+        "cancel": "取消"
+      },
+      "pushNotification": {
+        "updatePushNotification": "更新权限",
+        "updatePushNotificationMessage": "请前往设定更新通知权限。",
+        "title": "通知权限未启用",
+        "message": "请前往设定开启通知权限，以便接收推播通知。",
+        "cancel": "取消",
+        "setting": "前往设定"
+      }
+    },
+    "manageUser": {
+      "header_inedit_r": "储存",
+      "submitFailed": "储存失败"
+    }
+  },
+  "secretBase": {
+    "main": {
+      "header": "秘密基地",
+      "caption1": "我们致力保护您的资讯，并尊重您的隐私权。因此浏览该页面，需要经过登入验证才能开启。",
+      "bs_caption1": "安全的资产纪录方案",
+      "bs_caption2": "我们致力保护您的资讯，并尊重您的隐私权。因此浏览该页面，需要经过登入验证才能开启。",
+      "bs_caption3": "继续操作系统将向你收费，且你的订阅将依相同的价格自动续订，直到你透过 App Store 的设定取消订阅为止，而你也同意我们的条款。",
+      "bs_subscription_feature1": "可将多个银行户口整理于此",
+      "bs_subscription_feature2": "可将多个物业资讯整理于此",
+      "bs_subscription_feature3": "纪录保险箱地址/锁匙",
+      "bs_subscription_feature4": "记录你的秘密，让心灵找到私密空间",
+      "bs_btn": "每月HK8, 每年HK68",
+      "select_plan": "选择计划",
+      "emptyTitle": "目前尚无资讯"
+    },
+    "bankAccount": {
+      "header": "银行户口",
+      "header_r": "新增",
+      "header_inedit": "银行户口",
+      "header_inedit_r": "储存",
+      "form_field1": "银行名称",
+      "form_field2": "帐户号码",
+      "form_field3": "币别",
+      "bs_bank_title": "银行名称",
+      "bs_currency_title": "币别",
+      "emptySubtitle": "可将多个银行户口整理于此"
+    },
+    "property": {
+      "header": "物业",
+      "header_r": "新增",
+      "header_inedit": "物业",
+      "header_inedit_r": "储存",
+      "form_field1": "物业名称",
+      "form_field2": "地址",
+      "form_field3": "备注",
+      "emptySubtitle": "可将多个物业资讯整理于此"
+    },
+    "safetyDepositBox": {
+      "header": "保险箱",
+      "header_r": "新增",
+      "header_inedit": "保险箱",
+      "header_inedit_r": "储存",
+      "form_field1": "保险箱名称",
+      "form_field2": "保险箱开启方式",
+      "form_field3": "保险箱地址",
+      "form_field4": "备注",
+      "emptySubtitle": "地址/锁匙"
+    },
+    "confidentialEvent": {
+      "header": "绝密事件",
+      "header_r": "新增",
+      "header_inedit": "绝密事件",
+      "header_inedit_r": "储存",
+      "form_field1": "事件名称",
+      "form_field2": "事件详情",
+      "emptySubtitle": "记录你的秘密，让心灵找到私密空间"
+    }
+  },
+  "shareLove": {
+    "main": {
+      "header": "遗爱人间",
+      "caption1": "你的挚亲可以传承你应用中的人生经历、思想信念、生死安排意愿…快来设定，让他们更了解您。",
+      "caption2": "我被指定为帐号传承人的清单",
+      "emptyTitle": "目前尚无资讯"
+    },
+    "family_office": {
+      "header": "家族办公室",
+      "header_r1": "下一页",
+      "header_r2": "编辑",
+      "header_inedit": "家族办公室",
+      "header_inedit_r": "储存",
+      "faq_data": [
+        {
+          "question": "什么是家族办公室？",
+          "answer": "家族办公室是一个专为高净值个人或家族提供全方位财富管理和服务的私人机构。其主要目的是帮助家族管理财富、传承资产以及实现家族的长期目标。家族办公室通常分为两种类型："
+        },
+        {
+          "question": "",
+          "answer": [
+            {
+              "description": "单一家族办公室：仅为一个家族服务，高度定制化。"
+            },
+            {
+              "description": "多家族办公室：为多个家族提供服务，成本较低，但个性化程度可能不如单一家族办公室。"
+            }
+          ]
+        }
+      ],
+      "faq_question": "关于家族办公室的资讯：",
+      "faq_answer": "了解更多",
+      "faq_href": "https://www.familyofficehk.gov.hk/zh-hk/fohk-team-help/frequently-asked-questions-faq/index.html",
+      "form_data": [
+        {
+          "k": "did_family_office",
+          "question": "是否已经成立家族办公室？",
+          "answer": "否"
+        },
+        {
+          "k": "did_family_office_date",
+          "question": "成立日期",
+          "answer": "—"
+        },
+        {
+          "k": "family_office_name",
+          "question": "家族办公室名称",
+          "answer": "—"
+        },
+        {
+          "k": "registeration_address",
+          "question": "注册地址",
+          "answer": "—"
+        },
+        {
+          "k": "contact_person",
+          "question": "家族办公室联络人",
+          "answer": "—"
+        },
+        {
+          "k": "mobile",
+          "question": "联络人电话号码",
+          "answer": "—"
+        },
+        {
+          "k": "comment",
+          "question": "备注",
+          "answer": "—"
+        },
+        {
+          "k": "updated_at",
+          "question": "最后更新日期",
+          "answer": "—"
+        }
+      ],
+
+      "form_field1": "是否已经成立家族办公室？",
+      "form_field2": "成立日期",
+      "form_field3": "家族办公室名称",
+      "form_field4": "注册地址",
+      "form_field5": "家族办公室联络人",
+      "form_field6": "联络人电话号码",
+      "form_field7": "备注",
+      "form_field8": "最后更新日期",
+      "created_t": "是",
+      "created_f": "否"
+    },
+    "trust": {
+      "header": "信托",
+      "header_r1": "下一页",
+      "header_r2": "编辑",
+      "header_inedit": "信托",
+      "header_inedit_r": "储存",
+      "faq_data": [
+        {
+          "question": "什么是信托？",
+          "answer": "信托是一种法律安排，一方称为设立人将财产或资产转移给另一方称为受托人，由受托人根据信托契约的条款管理这些资产，以造福指定的受益人或实现特定目的。信托的核心特征是将资产的所有权与受益权分离，受托人有法律义务按照信托目的管理资产。"
+        },
+        {
+          "question": "信托通常涉及以下主要角色：",
+          "answer": [
+            {
+              "description": "设立人：提供资产并设立信托的人。"
+            },
+            {
+              "description": "受托人：负责管理信托资产并执行信托条款的人或机构。"
+            },
+            {
+              "description": "受益人：享有信托资产收益或最终分配的人。"
+            }
+          ]
+        }
+      ],
+      "faq_question": "关于信托的资讯，",
+      "faq_answer": "了解更多",
+      "faq_href": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E8%A8%97_(%E6%B3%95%E5%BE%8B)",
+      "form_data": [
+        {
+          "k": "did_trust",
+          "question": "是否已经成立信托？",
+          "answer": "否"
+        },
+        {
+          "k": "did_trust_date",
+          "question": "成立日期",
+          "answer": "—"
+        },
+        {
+          "k": "trust_name",
+          "question": "信托公司名称",
+          "answer": "—"
+        },
+        {
+          "k": "contact_person",
+          "question": "联络或负责人姓名",
+          "answer": "—"
+        },
+        {
+          "k": "mobile",
+          "question": "电话",
+          "answer": "—"
+        },
+        {
+          "k": "settlor",
+          "question": "委托人",
+          "answer": "—"
+        },
+        {
+          "k": "beneficiary",
+          "question": "受益人",
+          "answer": "—"
+        },
+        {
+          "k": "comment",
+          "question": "备注",
+          "answer": "—"
+        },
+        {
+          "k": "updated_at",
+          "question": "最后更新日期",
+          "answer": "—"
+        }
+      ],
+
+      "form_field1": "是否已经成立信托?",
+      "form_field2": "成立日期",
+      "form_field3": "信托公司名称",
+      "form_field4": "联络或负责人姓名",
+      "form_field5": "电话",
+      "form_field6": "委托人",
+      "form_field7": "受益人",
+      "form_field8": "备注",
+      "form_field9": "最后更新日期",
+      "created_t": "是",
+      "created_f": "否"
+    },
+    "user_inheritor": {
+      "header": "我的纪念帐号传承人",
+      "header_r": "新增",
+      "header_inedit": "编辑我的纪念帐号传承人",
+      "header_inedit_r": "从联络人",
+      "header_save": "储存",
+      "caption1": "你的挚亲可以传承你应用中的人生经历、思想信念、生死安排意愿…快来设定，让他们更了解您。",
+      "caption2": "最多可设定5人。如欲设定多于 5 人。每位需行政及资料储存费. 费用多少以用户储存用量计。如有需要可电邮查询。",
+      "status1": "已受邀",
+      "status2": "邀请中",
+      "status3": "已过期",
+      "status4": "已拒绝",
+      "form_caption1": "我们将发送简讯给受邀的传承人，传承人须于7日内注册并受邀，7日后连结将失效，需重新邀请。",
+      "form_caption2": "传承人浏览权限",
+      "form_field1": "传承人手机号码",
+      "form_field2": "姓氏",
+      "form_field3": "名字",
+      "form_field4": "开通所有权限",
+      "form_field5": "「遗爱人间」",
+      "form_field6": "可以代发讣闻",
+      "form_field7": "「我的人生经历」及「生命线」",
+      "form_field8": "「秘密基地」",
+      "form_field9": "「健康监察」",
+      "form_field10": "「有话同佢讲」",
+      "form_field11": "「人生总结表」",
+      "form_field12": "「最终章」",
+      "form_field13": "「个人探索」",
+      "form_field14": "开通所有权限",
+      "form_btn": "邀请",
+      "accept": "接受",
+      "reject": "拒绝",
+      "emptySubtitle": "你的挚亲可以传承你应用中的人生经历、思想信念、生死安排意愿…快来设定，让他们更了解您。 "
+    },
+    "pass_away_info": {
+      "header": "我传承的帐号",
+      "caption": "我被指定为帐号传承人的清单，我可以在这里回报用户是否已过世",
+      "form_caption1": "最后更新日期: ",
+      "form_caption2": "纪念帐号",
+      "form_caption3": "活跃用户",
+      "form_caption4": "核实中",
+      "bs_caption1": "状态确认",
+      "bs_caption2": "为了确保我们能够提供最好的服务和支持，若回报用户过世，将需要请你提供相关文件，我们的员工会联络你并核实详情。若确认无误，传承人将可以看到对方允许权限的帐号资料。 ",
+      "bs_btn1": "回报用户过世",
+      "bs_btn2": "没事，一切很好",
+      "bs_r_header": "回报用户过世",
+      "bs_r_header_l": "取消",
+      "bs_r_caption1_start": "我们深感悲痛地得知",
+      "bs_r_caption1_end": "的离世。为了继续提供服务和支持，我们希望能得到您或其他近亲的确认，以确保传承帐号能得到妥善的处理。请您提供必要的信息，我们将全力协助您完成这一过程。",
+      "bs_r_caption2": "如果传承人希望尽快在最短时间内传承过世用户的帐号，必须提供死者的：",
+      "bs_r_caption3": "（获授权的传承帐户内可能包含死者的「最终章」、「遗爱人间」安排、为死者发讣闻，可以浏览死者的「人生经历、生命线」、「秘密基地」、「生命规划」、「个人探索」、「后天信念」等。）",
+      "bs_r_ls1": "死亡证书核实副本",
+      "bs_r_ls2": "已报销的死者身份证",
+      "bs_r_ls3": "死者与承传人的关系证明",
+      "bs_r_ls4": "承传人身份证明文件",
+      "bs_r_form_field1": "过世时间",
+      "bs_r_form_field2": "死亡证书核实副本",
+      "bs_r_form_field3": "已报销的死者身份证",
+      "bs_r_form_field4": "死者与承传人的关系证明",
+      "bs_r_form_field5": "承传人身份证明文件",
+      "bs_r_btn": "下一步",
+      "bs_p_header": "选择继承帐户方案",
+      "bs_p_caption1": "如最终确认死者尚在人世，或提交文件不真确，所缴费用概不发还，并有可能被检举。 ",
+      "bs_p_caption2": "",
+      "verify": "请等待所有文件验证完毕"
+    },
+    "user_testament": {
+      "header": "订立遗嘱",
+      "header_r1": "下一页",
+      "header_r2": "编辑",
+      "header_inedit": "订立遗嘱",
+      "header_inedit_r": "储存",
+      "faq_data": [
+        {
+          "question": "什么是遗嘱？ ",
+          "answer": "遗嘱是一份法律文件，记录了一个人在过世后如何分配其财产和照护其子女的意愿。遗嘱可以指明财产继承人、执行遗嘱的人，以及其他特定的遗嘱。 "
+        },
+        {
+          "question": "订立遗嘱的好处",
+          "answer": [
+            {
+              "description": "财产分配：明确指定谁将继承你的财产，避免家人之间的纷争。 "
+            },
+            {
+              "description": "未成年子女保障：指定未成年子女的监护人，确保他们得到妥善的照顾。 "
+            },
+            {
+              "description": "法律保护：确保你的意愿得到法律保障和执行，避免法律纠纷。 "
+            },
+            {
+              "description": "减少负担：让家人在你过世后，能够依据遗嘱指示处理事务，减少他们的压力和负担。 "
+            },
+            {
+              "description": "个人意愿表达：可以包含特殊的最后愿望或葬礼计画书，确保你的价值观和意愿得以延续。 "
+            }
+          ]
+        }
+      ],
+      "faq_question": "关于订立遗嘱的信息：",
+      "faq_answer": "了解更多",
+      "faq_href": "https://www.youtube.com/watch?v=yVyE-Ybf5lI",
+      "form_data": [
+        {
+          "k": "did_testament",
+          "question": "是否已经订立遗嘱了呢？",
+          "answer": "未做"
+        },
+        {
+          "k": "did_testament_date",
+          "question": "订立日期",
+          "answer": "—"
+        },
+        {
+          "k": "testament_store_in",
+          "question": "遗嘱放在哪里",
+          "answer": "—"
+        },
+        {
+          "k": "comment",
+          "question": "备注",
+          "answer": "—"
+        },
+        {
+          "k": "updated_at",
+          "question": "最后更新日期",
+          "answer": "—"
+        }
+      ],
+
+      "form_field1": "是否已经订立遗嘱了呢？",
+      "form_field2": "订立日期",
+      "form_field3": "遗嘱放在哪里",
+      "form_field4": "备注",
+      "form_field5": "最后更新日期",
+      "created_t": "做了",
+      "created_f": "未做"
+    },
+    "phone_beneficiaries": {
+      "header": "手机受益人",
+      "header_r": "新增",
+      "header_inedit": "手机受益人",
+      "header_inedit_r": "储存",
+      "faq_data": [
+        {
+          "question": "",
+          "answer": "手机受益人可以在你过世后取用和下载储存你手机中的资料。你可以在先向 Apple 或 Google 提交受益人，并在此页面中记录谁是你的受益人。"
+        }
+      ],
+      "ref_data1": [
+        {
+          "t": "span",
+          "a": "如何为 Apple ID 加入遗产联系人："
+        },
+        {
+          "t": "a",
+          "a": "了解更多",
+          "href": "https://support.apple.com/zh-cn/102631"
+        }
+      ],
+      "ref_data2": [
+        {
+          "t": "span",
+          "a": "如何设定 Google 闲置帐户管理员："
+        },
+        {
+          "t": "a",
+          "a": "了解更多",
+          "href": "https://support.google.com/accounts/answer/3036546?hl=zh-Hans&sjid=8801110958703581035-NC"
+        }
+      ],
+      "form_caption1": "仅供摘要记录，详情请查询相关平台",
+      "form_caption2": "最后更新日期:",
+      "form_field1": "帐号平台",
+      "form_field2": "姓氏",
+      "form_field3": "名字",
+      "form_field4": "联系电话",
+      "form_field5": "关系"
+    },
+    "insurance_beneficiaries": {
+      "header": "保单受益人",
+      "header_r": "新增",
+      "header_inedit": "保单受益人",
+      "header_inedit_r": "储存",
+
+      "form_caption1": "仅供摘要记录，详情请查询相关保险公司",
+      "form_caption2": "最后更新日期:",
+      "form_field1": "保单公司名称",
+      "form_field2": "受益人姓氏",
+      "form_field3": "名字",
+      "form_field4": "受益人关系"
+    },
+    "goods_donor": {
+      "header": "捐赠机构",
+      "header_r": "新增",
+      "header_inedit": "捐赠机构",
+      "header_inedit_r": "储存",
+      "form_caption1": "仅供摘要记录，详情请查询相关机构",
+      "form_caption2": "最后更新日期:",
+      "addNewError": "最多 5 条记录",
+      "form_field1": "捐赠物品照片",
+      "form_field2": "捐赠财物资料",
+      "form_field3": "受捐机构"
+    },
+    "organs_donor": {
+      "header": "器官捐赠",
+      "header_inedit_c": "您对器官捐赠的安排",
+      "header_inedit_l": "取消",
+      "header_inedit_r": "储存",
+      "form_caption1": "最后更新日期:",
+      "form_field1": "您对器官捐赠安排为？",
+      "form_field2": "联络机构",
+      "form_field3": "备注",
+      "select1": "有",
+      "select2": "没有",
+      "select3": "尚未决定",
+      "faq_data": [
+        {
+          "question": "器官捐赠基本资讯",
+          "answer": "器官捐赠可以挽救多人生命，一位捐赠者最多可帮助8人重获新生。",
+          "t": "a",
+          "a": "了解更多",
+          "href": "https://www.organdonation.gov.hk/tc/about_organ_donation.html"
+        },
+        {
+          "question": "常见可捐赠器官",
+          "answer": "心脏、肺、心脏、肾脏、胰脏和小肠"
+        },
+        {
+          "question": "器官捐赠流程",
+          "answer": "1. 捐赠者签署器官捐赠同意书； \n2. 器官捐赠机构进行器官摘除手术； \n3. 器官移植手术。"
+        }
+      ],
+      "ref_data1": [
+        {
+          "t": "a",
+          "a": "了解更多",
+          "href": "https://www.organdonation.gov.hk/tc/about_organ_donation.html"
+        }
+      ]
+    },
+    "love_left_in_the_world": {
+      "header": "遗爱人间记事",
+      "header_r": "新增",
+      "header_inedit": "遗爱人间记事",
+      "header_inedit_r": "储存",
+      "form_field1": "标题",
+      "form_field2": "内容",
+      "form_caption1": "最后更新日期:"
+    }
+  },
+  "personalLifeOverviewChart": {
+    "main": {
+      "header": "人生总结表",
+      "caption": "反思自己的人生意义和价值,并且希望在告别礼上以此与大家分享自己过往的一生。",
+      "cate1": "十句形容自己的话",
+      "cate2": "我的生命价值",
+      "cate3": "人生感悟",
+      "cate4": "我的墓志铭",
+      "cate5": "我最爱的大头贴",
+      "empty": "暂无数据",
+      "emptyTitle": "目前尚无信息"
+    },
+    "describe_yourself_ten_sentences": {
+      "header": "十句形容自己的话",
+      "header_inedit": "十句形容自己的话",
+      "header_inedit_r": "储存",
+      "form_field1": "内容",
+      "form_field2": "录音",
+      "form_field3": "拍照",
+      "overTen": "超过十句"
+    },
+    "value_of_life": {
+      "header": "我的生命价值",
+      "header_inedit": "我的生命价值",
+      "header_inedit_r": "储存",
+      "form_field1": "内容"
+    },
+    "life_insights": {
+      "header": "人生感悟",
+      "header_inedit": "人生感悟",
+      "header_inedit_r": "储存",
+      "form_field1": "内容"
+    },
+    "epitaph": {
+      "header": "我的墓志铭",
+      "header_inedit": "我的墓志铭",
+      "header_inedit_r": "储存",
+      "form_field1": "内容"
+    },
+    "favorite_headshot": {
+      "header": "我最爱的大头贴",
+      "title": "建议每年都㨂选一张最爱大头贴。那告别礼的相都是最近自己喜爱的，又不用家人伤脑筋。",
+      "form_field1": "输入照片中的年龄",
+      "bs_title1": "选择我最喜欢的大头贴",
+      "bs_title2": "照片已存在",
+      "bs_title3": "照片已更改",
+      "bs_btn_update": "上传照片",
+      "age": "岁",
+      "select_age_error": "所选年龄必须从 1 到 ",
+      "last": "没有更多内容",
+      "askingAuth": "需要相册权限",
+      "msg": "请允许应用访问你的相册。",
+      "confirmDeleteTitle": "确认删除大头贴",
+      "confirmDeleteMsg": "你确定要删除这张大头贴吗？此操作无法撤销。",
+      "delete": "删除",
+      "cancel": "取消"
+    }
+  },
+  "splash": {
+    "message": "人生无常 不留遗憾\n保存真我 绝密私隐",
+    "start_button": "开始使用"
+  },
+  "tabbar": {
+    "home": "主页",
+    "life_flow": "我的人生经历",
+    "profile": "生命管理"
+  },
+  "errors": {
+    "30001": "您无法删除此继承人，因为该继承人已提交您的死亡证明。",
+    "idle": {
+      "title": "自动登出",
+      "message": "由于您30分钟内没有任何操作，系统已自动将您登出。",
+      "warning": "为保安理由，有限时设置，请問你正在使用中嗎？"
+    },
+    "deleted_account": "已删除账户",
+    "phone_number_not_allowed_self": "不能使用自己的电话号码",
+    "phone": {
+      "hk": "电话号码必须为8位数字",
+      "cn": "电话号码必须为11位数字",
+      "us": "电话号码必须为10位数字",
+      "general": "电话号码必须为5-15位数字"
+    },
+    "maintenance": {
+      "title": "系统维护中"
+    },
+    "force_upgrade": {
+      "title": "需要更新",
+      "button": "立即更新"
+    },
+    "title": "错误",
+    "tip": "提示",
+    "max_length": "最多{{max}}个字符",
+    "date_format": "日期格式必须为 DD/MM/YYYY",
+    "date_before_now": "日期必须在今天之前",
+    "required": {
+      "title": "必填",
+      "message": "请选择日期"
+    },
+    "mediaPicker": {
+      "errorMsg": "无法选择媒体文件。请再试一次。",
+      "permission": "需要相机权限才能拍照或录像",
+      "maxSize": "每個檔案請選擇小於400MB的檔案"
+    },
+    "networkError": {
+      "title": "网络错误",
+      "message": "无法连接至服务器。请检查你的网络连接然后再试一次。"
+    },
+    "authError": {
+      "title": "认证错误",
+      "message": "你的登录时段已过期或你没有权限。请重新登录。"
+    },
+    "validationError": {
+      "title": "资料错误",
+      "message": "你输入的部分资料无效。请检查并重试。"
+    },
+    "serverError": {
+      "title": "服务器错误",
+      "message": "服务器出现问题。我们正在修复中。"
+    },
+    "notFoundError": {
+      "title": "未找到",
+      "message": "找不到所请求的资源。"
+    },
+    "unknownError": {
+      "title": "未知错误",
+      "message": "发生了意外错误。请稍后再试。"
+    },
+    "alert": {
+      "ok": "确定",
+      "retry": "重试",
+      "cancel": "取消",
+      "delete": "删除"
+    },
+    "biometricNotSupported": "设备不支持生物识别登录",
+    "network": "无法连接到服务器。请检查你的网络连接。",
+    "auth": "需要重新登录才能继续。",
+    "authgear_init_error": "初始化失败。请稍后再试。",
+    "server": "服务器遇到问题。请稍后再试。",
+    "notFound": "找不到所请求的信息。",
+    "unknown": "出现了问题。请再试一次。",
+    "validation": "无效的{{field}}：{{message}}。",
+    "pageNotExist": "该页面不存在。",
+    "form": {
+      "required": "此栏位必填。",
+      "invalidEmail": "请输入有效的电邮地址。",
+      "passwordMismatch": "密码不匹配。",
+      "invalidFormat": "格式无效",
+      "age": "年龄必须介于0和你的年龄之间"
+    },
+    "api": {
+      "timeout": "请求逾时。请再试一次。",
+      "unavailable": "服务暂时不可用。"
+    },
+    "imagePicker": {
+      "errorMsg": "无法选择图片，请再试一次",
+      "maxFiles": "最多只能上传 {{maxFiles}} 个文件"
+    },
+    "videoPicker": {
+      "errorMsg": "无法选择视频，请再试一次",
+      "maxFiles": "最多只能上传 {{maxFiles}} 个文件"
+    },
+    "forceLogout": {
+      "title": "强制登出",
+      "message": "你的登录时段已过期。请重新登录。"
+    },
+    "permission": {
+      "shareInvitation": {
+        "message": "我想和你分享我的心路历程。用几分钟在App Store/ Google Play下载和注册Deep Soul 就可和我一同经历了🥰",
+        "invite": "邀请",
+        "invitePopupTitle": "邀请用户",
+        "invitePopupMessage": "此用户尚未注册Deep Soul. 你想邀请他吗？",
+        "invitePopupInviteBtn": "邀请"
+      },
+      "editGroup": {
+        "title": "编辑组别名称",
+        "message": "请输入新的组别名称",
+        "errorUpdate": "更新组别时出现错误，请稍后再试"
+      },
+      "deleteGroup": {
+        "title": "确认删除组别",
+        "message": "你确定要删除「{{groupName}}」组别吗？此操作无法撤销。",
+        "errorDelete": "删除组别时出现错误，请稍后再试"
+      },
+      "editUser": {
+        "errorNotFound": "找不到该用户所属的权限组，请稍后再试"
+      },
+      "deleteUser": {
+        "title": "确认删除用户",
+        "message": "你确定要删除用户 {{userName}} 吗？此操作无法撤销。",
+        "errorDelete": "删除用户时出现错误，请稍后再试"
+      }
+    },
+    "user_inheritor": {
+      "contact_not_found": "没有找到联系人",
+      "reject_permission": "用户拒绝授予联系人权限"
+    }
+  },
+  "post": {
+    "lifeFlow": {
+      "headerTitle": "我的人生经历",
+      "filter": {
+        "selectDate": "选择日期",
+        "allDates": "所有日期",
+        "lastWeek": "最近一周",
+        "lastMonth": "最近一个月",
+        "customRange": "自定义日期范围",
+        "unknown": "未知筛选",
+        "allMoods": "选择心情",
+        "momentTags": "生活点滴标签",
+        "trackTags": "人生轨迹标签",
+        "lifeMomentTab": "生活点滴",
+        "lifeTrackTab": "人生轨迹"
+      }
+    },
+    "tabLifeMoment": {
+      "loading": "载入中...",
+      "empty": "没有符合条件的内容"
+    },
+    "postCard": {
+      "draft": "草稿",
+      "noTitle": "没有标题",
+      "noContent": "没有内容",
+      "info": "内容详情",
+      "edit": "编辑",
+      "delete": "删除",
+      "deleteSuccessTitle": "成功",
+      "deleteSuccessMsg": "贴文已成功删除",
+      "deleteErrorTitle": "错误",
+      "deleteErrorMsg": "删除贴文时出现错误，请稍后再试",
+      "confirmDeleteTitle": "确认删除贴文",
+      "confirmDeleteMsg": "你确定要删除这篇贴文吗？此操作无法撤销。",
+      "cancel": "取消",
+      "viewMore": " …查看更多",
+      "notShared": "未分享",
+      "Reply": "回复",
+      "Response": "回应",
+      "noReply": "未有回应",
+      "Continue": "增加回应",
+      "numOfReplies": "{{count}}则回应",
+      "confirmDeleteReplyTitle": "确认删除回应",
+      "confirmDeleteReplyMsg": "你确定要删除这篇回应吗？此操作无法撤销。",
+      "deleteErrorReplyTitle": "错误",
+      "deleteErrorReplyMsg": "删除回应时出现错误，请稍后再试",
+      "updateErrorReplyTitle": "错误",
+      "updateErrorReplyMsg": "更新回应时出现错误，请稍后再试",
+      "lifeChartHeaderTitle": "我的人生经历",
+      "typeMessage": "输入消息",
+      "editMessage": "编辑消息"
+    },
+    "draftNotificationBar": {
+      "draftStatus": "你有{{count}}个未发布/保存的输入进行中"
+    },
+    "tabLifeTrack": {
+      "loading": "载入中...",
+      "empty": "没有符合条件的内容"
+    },
+    "postCardListingPage": {
+      "header": "亲友人生经历",
+      "headerSayToYou": "有话同我讲",
+      "empty": "暂无内容"
+    },
+    "postDateRangeSelector": {
+      "header": "日期筛选",
+      "customHeader": "自定义日期范围",
+      "startDate": "开始日期",
+      "endDate": "结束日期",
+      "apply": "套用",
+      "errorTitle": "错误",
+      "errorMsg": "开始日期必须早于或等于结束日期"
+    },
+    "lifeTrackFilter": {
+      "clear": "清空",
+      "selectAll": "全选",
+      "header": "人生轨迹标签",
+      "apply": "套用",
+      "title": "人生轨迹",
+      "desc": "把过往不同阶段的人事，化追忆成图文。您今天怀念的记下，将成至亲津津的回味。"
+    },
+    "postTypeFilter": {
+      "clear": "清空",
+      "selectAll": "全选",
+      "header": "生活点滴标签",
+      "apply": "套用",
+      "title": "生活点滴"
+    },
+    "postInfoBottomSheet": {
+      "header": "经历详情",
+      "startDate": "开始日期",
+      "endDate": "结束日期",
+      "weather": "天气",
+      "participants": "参与人物",
+      "location": "地点",
+      "age": "年龄",
+      "restaurantName": "餐厅名称",
+      "foodName": "食物名称",
+      "interest": "兴趣",
+      "schoolScore": "学校分数",
+      "title": "标题",
+      "content": "内容",
+      "mood": "事件心情",
+      "sharedUsers": "可浏览用户",
+      "noSharedUsers": "目前没有任何用户可以浏览",
+      "whenCanReadThePost": "可读取日期",
+      "readPermission": "浏览权限",
+      "readPermissionDesc": "指定可读取日期"
+    },
+    "videoAndImagesField": {
+      "label": "视频及图像"
+    },
+    "dateRangePicker": {
+      "startDate": "开始日",
+      "endDate": "结束日",
+      "startDateRequired": "开始日期为必填",
+      "endDateInvalid": "结束日不能早于开始日",
+      "startDateInvalid": "开始日不能晚于结束日"
+    },
+    "sliderMotionRateField": {
+      "label": "事件心情",
+      "mood": "心情",
+      "desc": "您可左右拖拉，找出与事件當下相符的心情",
+      "veryUnhappy": "非常不愉快",
+      "calm": "平静",
+      "veryHappy": "非常愉快"
+    },
+    "textAreaField": {
+      "label": "事件详情",
+      "placeholder": "请输入内容...",
+      "required": "此栏位为必填",
+      "maxLength": "不能超过{{max}}个字符"
+    },
+    "textInputField": {
+      "label": "标题",
+      "placeholder": "请输入",
+      "required": "此栏位为必填",
+      "maxLength": "不能超过{{max}}个字符"
+    },
+    "voiceRecorderField": {
+      "label": "语音",
+      "recordPermission": "录音权限",
+      "recordPermissionMsg": "请允许应用程序使用麦克风进行录音",
+      "recordFail": "录音失败",
+      "recordFailMsg": "无法开始录音，请重试",
+      "tooShort": "录音太短",
+      "tooShortMsg": "请至少录制1秒的语音",
+      "stopFailMsg": "无法停止录音，请重试",
+      "discardConfirm": "舍弃录音？",
+      "discard": "舍弃",
+      "cancel": "取消",
+      "audio": "音频",
+      "tapToStop": "点击结束录音",
+      "done": "完成",
+      "tapToRecord": "点击已进行录音"
+    },
+    "weatherSelector": {
+      "required": "请选择天气",
+      "label": "天气",
+      "placeholder": "请选择"
+    },
+    "customPostTypeBottomSheet": {
+      "header": "自定义类别",
+      "typeName": "类别名称",
+      "typeDescription": "描述",
+      "placeholder": "请输入",
+      "createFail": "自定义类别失败，请稍后再试",
+      "add": "新增",
+      "edit": "编辑",
+      "loading": "处理中...",
+      "customNameRequired": "请输入类别名称"
+    },
+    "postCreateSelectBottomSheet": {
+      "lifeMomentTab": "生活点滴",
+      "lifeTrackTab": "人生轨迹",
+      "header": "建立人生经历",
+      "desc": "「人生瑰宝，尽在此中。」你的人生经历，将会成为你挚爱的瑰宝。"
+    },
+    "lifeMomentSelectionView": {
+      "customType": "自定义类别",
+      "customTypeDesc": "你可以创制适合自己独特的类别。",
+      "headerDesc": "记下半年来的生活与情感，从生命线看见心灵的起伏。"
+    },
+    "lifeTrackSelectionView": {
+      "customType": "自定义类别",
+      "customTypeDesc": "你可以创制适合自己独特的类别。",
+      "headerDesc": "把过往不同阶段的人事，化追忆成图文。您今天怀念的记下，将成至亲津津的回味。"
+    },
+    "voiceMessagePlayer": {
+      "loadFail": "无法载入音频文件",
+      "loadError": "音频载入错误",
+      "playbackFail": "播放失败",
+      "playbackFailMsg": "无法播放音频，请重试",
+      "waveformFail": "波形渲染失败"
+    },
+    "motionRangeBottomSheet": {
+      "header": "心情筛选",
+      "veryHappy": "非常愉快",
+      "calm": "平静",
+      "veryUnhappy": "非常不愉快",
+      "apply": "套用"
+    },
+    "filterBar": {
+      "selectDate": "选择日期",
+      "selectEmotion": "选择情绪",
+      "selectLabel": "选择标签",
+      "selectContentType": "选择内容类型",
+      "today": "今天",
+      "thisWeek": "本周",
+      "thisMonth": "本月",
+      "thisYear": "今年",
+      "all": "全部",
+      "happy": "快乐",
+      "grateful": "感恩",
+      "sad": "悲伤",
+      "angry": "愤怒",
+      "surprised": "惊讶",
+      "family": "家庭",
+      "work": "工作",
+      "health": "健康",
+      "love": "爱情",
+      "friendship": "友谊",
+      "travel": "旅行",
+      "study": "学习",
+      "image": "图片",
+      "video": "视频",
+      "audio": "音频",
+      "text": "文字"
+    },
+    "createPost": {
+      "next": "下一步",
+      "loading": "加载中...",
+      "add": "新增",
+      "edit": "编辑",
+      "create": "建立",
+      "lifeTrack": "人生经历",
+      "lifeMoment": "生活点滴",
+      "saveDraftSuccess": "草稿已保存",
+      "saveDraftFail": "保存草稿失败",
+      "weatherOptions": {
+        "sunny": "晴天",
+        "cloudy": "多云",
+        "overcast": "阴天",
+        "rainy": "雨天",
+        "snow": "雪天",
+        "thunderStorm": "雷阵雨",
+        "foggy": "起雾",
+        "hail": "冰雹",
+        "windy": "大风",
+        "blizzard": "暴风雪",
+        "typhoon": "台风"
+      },
+      "from": {
+        "error": "错误",
+        "unKnowErrorMsg": "无法加载帖子数据，请稍后再试",
+        "allRequiredFields": "请确保所有必填字段都已填写",
+        "submitFailed": "提交失败，请稍后再试。",
+        "invalidFormat": "格式无效",
+        "section": {
+          "background": "事件背景",
+          "info": "事件信息",
+          "mood": "事件心情",
+          "trackMood": "轨迹心情",
+          "trackTime": "轨迹时间",
+          "trackInfo": "轨迹信息"
+        },
+        "age": {
+          "label": "年龄",
+          "placeholder": "请输入数字"
+        },
+        "participants": {
+          "label": "参与人物",
+          "placeholder": "E.g. Anna, Jim"
+        },
+        "location": {
+          "label": "地点",
+          "placeholder": "E.g 中环"
+        },
+        "restaurantName": {
+          "label": "餐厅名称",
+          "placeholder": "E.g. 星巴克"
+        },
+        "foodName": {
+          "label": "食物名称",
+          "placeholder": "E.g. 披萨"
+        },
+        "academicWorkInterest": {
+          "label": "学业 / 工作 / 兴趣",
+          "placeholder": "E.g. 人工智能"
+        },
+        "schoolScore": {
+          "label": "成绩 / 成效 / 成就",
+          "placeholder": "E.g. 95"
+        },
+        "whoSadness": {
+          "label": "谁受伤了？",
+          "placeholder": "请输入"
+        }
+      }
+    },
+    "customLifePostTypeListing": {
+      "header": "生活点滴自定义类别",
+      "lifeTrackHeader": "人生轨迹自定义类别",
+      "add": "新增",
+      "empty": "目前尚无信息",
+      "loading": "载入中...",
+      "loadFail": "载入失败，请重试",
+      "delete": "删除",
+      "edit": "编辑",
+      "snackbarAdd": "新增自定义类别",
+      "editModalTitle": "编辑类别",
+      "editModalName": "类别名称",
+      "editModalDesc": "描述 (选填)",
+      "cancel": "取消",
+      "save": "保存",
+      "saving": "保存中...",
+      "updateSuccess": "更新成功",
+      "deleteSuccess": "删除成功",
+      "deleteFail": "删除失败",
+      "updateFail": "更新失败",
+      "confirmDeleteTitle": "确认删除自订类别",
+      "confirmDeleteMsg": "你确定要删除这个自订类别吗？此操作将会把所有属于此组别的帖文一并删除，无法复原。",
+      "error": {
+        "postTypeIsUsed": "此类别已被使用，无法删除"
+      }
+    },
+    "myDraftList": {
+      "header": "我的草稿",
+      "emptyTitle": "没有草稿",
+      "emptyDesc": "当你创建内容时，系统会自动保存草稿。你可以随时回来继续编辑。",
+      "saveDraft": "是否保存草稿？",
+      "draftLimitTitle": "草稿上限",
+      "draftLimit": "{{type}}已达到此类型的10个草稿上限。请删除一个草稿后再保存。",
+      "lifeMoment": "生活点滴",
+      "lifeTrack": "人生轨迹",
+      "messageToYou": "有话同佢讲"
+    },
+    "lifeFlowSearch": {
+      "recent": "最近搜索",
+      "clearAll": "清除全部"
+    },
+    "aiFeedback": {
+      "analyzing": "请稍候...",
+      "generateButton": "Souli 密语 💝 听听 💞",
+      "error": "分析你的人生经历时发生错误，请稍后再试。",
+      "consentTitle": "让 Souli 聆听您的心声",
+      "consentMessage": "Souli (您的AI密友) 想倾听您的心声，帮您看见一点亮光。为了让 Souli 更好理解您，我们需要传送您的贴文内容给系统分析。💛 请先确认内文没有密码、银行账户或个人资料。",
+      "consentAgree": "我明白并同意，请 Souli 帮我",
+      "consentDisagree": "我先编辑一下",
+      "rejectedFeedback": "我们察觉到你的内容或许涉及需要更即时支援的情绪状况。请立即按下右下角的救生圈，寻找专业协助与紧急支援热线。",
+      "hotlineMessage": "请立即按下救生圈，寻找专业协助与紧急支援热线。"
+    }
+  },
+  "privacySettings": {
+    "whenCanReadThePost": "指定可读取日期",
+    "whenCanReadThePostDesc": "您可设定读取日期，有浏览权限的用户在指定日期后才可阅读",
+    "whenCanReadThePostError": "请选择日期",
+    "whenCanReadThePostPlaceholder": "请选择",
+    "editTitle": "编辑人生经历",
+    "createTitle": "建立人生经历",
+    "loading": "处理中...",
+    "publish": "发布",
+    "permissionTitle": "此文浏览权限设定",
+    "private": "私人",
+    "privateDesc": "除您以外没人可以阅读此文章",
+    "specificUsers": "指定可浏览用户",
+    "specificUsersDesc": "请到设定中新增浏览权限",
+    "userSelector": "可浏览用户",
+    "error": "错误",
+    "saveFailed": "保存失败，请稍后再试",
+    "selectUser": "请选择至少一个用户"
+  },
+  "sayToYou": {
+    "header": "有话同佢讲",
+    "subtitle": "延迟告白、人生四道",
+    "type": {
+      "THANKS_TO_YOU": {
+        "label": "好在有你",
+        "emptyMessage": "觉得当面真诚说「感激」有点尴尬吗？在这里向他说吧！"
+      },
+      "SORRY": {
+        "label": "对不起",
+        "emptyMessage": "没有勇气当面说「对不起」吗？在这里向他说吧！"
+      },
+      "HAVE_SOMETHING_TO_TELL_YOU": {
+        "label": "有话跟你说",
+        "emptyMessage": "和对方分享内心深处的心意与想法"
+      },
+      "GRATEFUL_FOR_YOU": {
+        "label": "感恩有你",
+        "emptyMessage": "表达感恩，赞赏对方的存在和所带来的影响你"
+      }
+    }
+  },
+  "sayToYouList": {
+    "emptyTitle": "目前尚无信息",
+    "emptyDesc": "暂无信息，立即新增吧！",
+    "add": "新增",
+    "loading": "载入中..."
+  },
+  "tutorial": {
+    "steps": {
+      "1": {
+        "title": "不再虚拟，建立真我",
+        "desc": "您除了可借「九型人格」、「MBTI」等性格分析了解自己外，还能从信仰、哲学、人物、事件、书本……等了解自己的性格、思想、信念是怎样塑造而成的。不用虚拟或伪装，做个真实的自己。"
+      },
+      "2": {
+        "title": "记录人生经历",
+        "desc": "鼓励储蓄、探索快乐！无需伪装，尽情倾吐，AI 会给您个性化情绪支援。「生命线」助您了解一生。还可分享和寻回您生命轨迹中的点点滴滴！您的资料都是绝对保密！"
+      },
+      "3": {
+        "title": "有话同佢讲",
+        "desc": "这是您的「延迟告白」、「人生四道」，您能把长埋心底难以启齿的事件记录在这里，在设定可读取日期后，对方便能接收到您的心意。"
+      },
+      "4": {
+        "title": "最终章和遗爱安排",
+        "desc": "「谈生论死，人之常情」！您可以计划身后事的安排，如器官捐赠、葬礼仪式.....以至「遗爱人间」…等，让传承人能依照您的想法参与您的人生。"
+      },
+      "5": {
+        "title": "家庭精神传承安排",
+        "desc": "「开启心锁，承传真我！」您可以把这个应用的所有资料加密预设留给您的挚爱，让他们可不时翻阅你的思想信念、人生轨迹、情感经历、心底话….，并了解您生死安排的意愿….让真实的您永留他们心中。"
+      }
+    },
+    "next": "下一步",
+    "registerOrLogin": "注册 / 登录"
+  },
+  "home": {
+    "postSection": {
+      "empty": "暂无贴文",
+      "emptyDesc": "快来叫你朋友和你分享他们的生活点滴给你吧！",
+      "more": "查看更多"
+    },
+    "aiFeedback": {
+      "header": "我的生命线"
+    }
+  },
+  "datetimePicker": {
+    "title": "选择日期",
+    "confirm": "确认",
+    "notSelected": "未选择"
+  },
+  "permission": {
+    "addUser": {
+      "titleAdd": "添加用户",
+      "titleEdit": "编辑用户",
+      "fromContact": "从联系人",
+      "phoneLabel": "手机号码",
+      "input": "请输入",
+      "firstName": "姓氏",
+      "lastName": "名字",
+      "loading": "处理中...",
+      "add": "添加",
+      "update": "更新",
+      "complete": "完成",
+      "notRegistered": "此用户尚未注册Deep Soul",
+      "alreadyInGroup": "此用户已经在组别中",
+      "validation": {
+        "phonePrefix": {
+          "required": "国际区号不能为空"
+        },
+        "phoneNumber": {
+          "required": "手机号码不能为空"
+        },
+        "firstName": {
+          "required": "姓不能为空"
+        },
+        "lastName": {
+          "required": "名字不能为空"
+        }
+      }
+    },
+    "addGroup": {
+      "title": "添加用户组别",
+      "editTitle": "编辑用户组别",
+      "save": "保存",
+      "groupName": "组别名称",
+      "input": "请输入",
+      "loading": "处理中...",
+      "add": "新增",
+      "createFail": "创建用户组别失败，请稍后再试",
+      "validation": {
+        "groupName": {
+          "required": "组别名称不能为空"
+        }
+      }
+    },
+    "contact": {
+      "title": "选择联系人",
+      "search": "搜索",
+      "loading": "载入联系人...",
+      "noPermission": "未授予联系人权限，请允许应用访问您的联系人",
+      "notFound": "未找到匹配的联系人",
+      "empty": "没有可显示的联系人",
+      "unknown": "未知联系人",
+      "error": "无法载入联系人"
+    },
+    "group": {
+      "addUser": "添加用户",
+      "manageUser": "管理用户组别",
+      "browseUser": "可浏览用户"
+    },
+    "content": {
+      "editTip": "你对浏览权限名单做出编辑时，系统并不会传送通知。",
+      "whoCanView": "谁可以浏览此篇人生经历",
+      "selectAll": "全选"
+    },
+    "user_not_registered": {
+      "info": "信息",
+      "message": "此用户尚未注册Deep Soul"
+    },
+    "userItem": {
+      "notRegistered": "未注册"
+    },
+    "reminder": {
+      "addContact": "请到设定增加联系人"
+    }
+  },
+  "myLifeChart": {
+    "header": "我的生命线",
+    "subtitle": "人生起伏·一览无遗",
+    "checkMore": "按点查看内容",
+    "empty": "暂无数据",
+    "timeSelector": {
+      "week": "周",
+      "month": "月",
+      "year": "年"
+    },
+    "graph": {
+      "avgTrend": "心情平均趋势",
+      "happy": "愉快",
+      "calm": "平静",
+      "unhappy": "不愉快",
+      "moodRecord": "心情记录",
+      "mood": "心情",
+      "avg": "平均",
+      "loading": "载入中..."
+    },
+    "postsBottomSheet": {
+      "title": "{{count}}则人生经历",
+      "empty": "此点没有任何人生经历",
+      "loading": "载入中..."
+    },
+    "weekdays": {
+      "0": "周日",
+      "1": "周一",
+      "2": "周二",
+      "3": "周三",
+      "4": "周四",
+      "5": "周五",
+      "6": "周六"
+    }
+  },
+  "indexSection": {
+    "myLifeMoments": "探索快乐回忆",
+    "sharedLifeMoments": "亲友人生经历",
+    "msgToMe": "有话同我讲"
+  },
+  "login": {
+    "failed": "登錄失敗",
+    "loginFirst": "請先登錄"
+  },
+  "biometric": {
+    "firstTimeEnableTitle": "生物認證",
+    "firstTimeEnableDesc": "是否启用生物識別登入？",
+    "firstTimeEnableEnable": "启用",
+    "firstTimeEnableCancel": "取消",
+    "success": "启用成功",
+    "error": "启用生物識別失敗",
+    "deviceNotSupported": "裝置不支援生物辨識登入",
+    "noEnrollment": "請先在設備設置中註冊生物識別（指紋或面部）",
+    "lockout": "生物識別已被鎖定，請稍後重試或使用其他登錄方式",
+    "noPasscode": "請先為設備設置密碼",
+    "privateKeyNotFound": "生物識別私鑰無效，請重新启用生物識別",
+    "unknownError": "發生未知錯誤，請重試",
+    "verifyFailed": "驗證失敗，請重試"
+  },
+  "ashes": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "bankAccount": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "ceremonyPreference": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "coffin": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "confidentialEvent": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "describeYourselfTenSentences": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "enduringPowerOfAttorney": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "epithap": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "favoriteHeadShot": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "funeral": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "goodsDonor": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "inheritor": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "insuranceBeneficiaies": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "lifeInsights": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "loveLeftInTheWorld": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "medicalPreference": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "organsDonor": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "palliativeCare": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败"
+  },
+  "passAwayInfo": {
+    "purchaseSuccess": "购买成功，等待管理员确认",
+    "purchaseFailed": "购买失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "submitAlert": "请仔细考虑此操作"
+  },
+  "phoneBeneficiaries": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "property": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "safetyDepositBox": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "secretBaseService": {
+    "purchaseSuccess": "购买成功",
+    "purchaseFailed": "购买失败"
+  },
+  "userBeneficiaries": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败"
+  },
+  "userInheritor": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败",
+    "submitAlert": "请仔细考虑此操作"
+  },
+  "userTestament": {
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "valueOfLife": {
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败",
+    "submitSuccess": "储存成功",
+    "submitFailed": "储存失败",
+    "updateSuccess": "更新成功",
+    "updateFailed": "更新失败"
+  },
+  "inheritorWaitingForm": {
+    "error": {
+      "title": "邀请错误",
+      "message": "找不到邀请信息或邀请已失效"
+    },
+    "invitationAlert": "传承人邀请",
+    "invitationAlert2": "{{fullName}}邀请您成为传承人。您想接受还是拒绝这个邀请？",
+    "acceptTitle": "你已成为{{fullName}}的帐号传承人",
+    "rejectTitle": "你已拒绝{{fullName}}的帐号传承人",
+    "rejectSuccess": "您已成功拒绝{{fullName}}的邀请",
+    "acceptSuccess": "当对方不幸过世时，你可以向我们回报，并成为帐号传承人。",
+    "actionFailed": "操作失败，请稍后再试",
+    "expiredMessage": "邀请已过期",
+    "header": "繼承人等待中",
+    "WIP": "等待中",
+    "ACCEPT": "接受",
+    "REJECT": "拒絕",
+    "EXPIRE": "已過期"
+  },
+  "countryCode": {
+    "placeholder": "搜索地区代码"
+  },
+  "adPartner": {
+    "mber_table": {
+      "title": "Mber Table 精致餐桌宴",
+      "subtitle": "人宠餐桌宴体验",
+      "paragraphs": [
+        [{ "t": "span", "a": "邀您与毛孩共赴一场味觉与情感的盛宴！" }],
+        [{ "t": "span", "a": "独一无二盛宴中，您将体验到：" }],
+        [{ "t": "bold", "a": "主厨精心设计的人类及毛孩专属餐单：" }],
+        [
+          {
+            "t": "span",
+            "a": "精选新鲜优质食材，兼顾美味与营养，让您和毛孩都能享受舌尖上的幸福。"
+          }
+        ],
+        [{ "t": "span", "a": "由专业演示者为您介绍精选美酒与菜式" }],
+        [
+          { "t": "bold", "a": "宠主专属套餐" },
+          { "t": "span", "a": "（6道精致菜式）" },
+          { "t": "bold", "a": "$680/位" },
+          { "t": "span", "a": "起" }
+        ],
+        [
+          { "t": "bold", "a": "毛孩专属套餐" },
+          { "t": "span", "a": "（5道宠物精致菜式）" },
+          { "t": "bold", "a": "$180/位" },
+          { "t": "span", "a": "起" }
+        ],
+        [{ "t": "bold", "a": "温馨浪漫的用餐环境：" }],
+        [
+          {
+            "t": "span",
+            "a": "精心布置的场地，营造出温馨浪漫的氛围，让您和毛孩在舒适的环境中享受美好时光。"
+          }
+        ],
+        [
+          {
+            "t": "span",
+            "a": "Mber 人宠餐桌宴体验，不仅仅是一顿饭，更是一次心与心的交流，一次爱与陪伴的见证。"
+          }
+        ],
+        [
+          {
+            "t": "bold",
+            "a": "名额有限，立即预约，与您的毛孩共赴最有仪式感的盛宴吧！"
+          }
+        ],
+        [
+          { "t": "span", "a": "地点：西贡/元朗/尖沙咀/葵涌/" },
+          { "t": "bold", "a": "马鞍山" },
+          { "t": "span", "a": "（新登场-游水必到）" }
+        ],
+        [{ "t": "bold", "a": "费用：" }],
+        [
+          { "t": "span", "a": "宠主 " },
+          { "t": "bold", "a": "HK$680" },
+          { "t": "span", "a": "起" }
+        ],
+        [
+          { "t": "span", "a": "宠主素食精致餐 " },
+          { "t": "bold", "a": "HK$680" },
+          { "t": "span", "a": "起(新登场）" }
+        ],
+        [
+          { "t": "span", "a": "毛孩 " },
+          { "t": "bold", "a": "HK$180" },
+          { "t": "span", "a": "起" }
+        ],
+        [
+          { "t": "bold", "a": "报名方式：" },
+          { "t": "span", "a": "请 " },
+          { "t": "a", "a": "WhatsApp: +852 9267 2636" },
+          { "t": "span", "a": "（3日前预订）" }
+        ],
+        [{ "t": "span", "a": "期待与您和您的毛孩相遇！" }]
+      ]
+    }
+  },
+  "moodSupport": {
+    "externalLink": "Deep Soul提醒",
+    "title": "我们很关心你",
+    "message": "情绪好低落😞？不知道怎么办？试试跟他们讲，应该帮到你。",
+    "getHelp": "情绪很低落，打电话给我们吧。",
+    "feedback": "人生不如意的时候，记得让Souli 抱抱",
+    "hotlineTitle": "情绪支援热线",
+    "hotlineSubtitle": "如果您需要帮助，请联系以下热线",
+    "freeHotline": "免费热线",
+    "resourceDatabase": "身、心、灵资料库",
+    "showMore": "显示更多",
+    "collapse": "收起",
+    "disclaimer": "网站内容概与Deep Soul 无关，敬请留意。"
+  },
+  "appFeedback": {
+    "subject": "向Deep Soul提供意见"
+  }
+}

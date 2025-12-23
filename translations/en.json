@@ -1,0 +1,1874 @@
+{
+  "common": {
+    "language": {
+      "title": "Select your language",
+      "zh_hk": "繁體中文",
+      "en": "English",
+      "zh_hans": "简体中文"
+    },
+    "button": {
+      "reminder": "Reminder",
+      "cancel": "Cancel",
+      "select": "Select",
+      "mutli_select": "Please select",
+      "confirm": "Confirm",
+      "close": "Close",
+      "read": "Read",
+      "add": "Add",
+      "open": "Open",
+      "invite": "Invite"
+    },
+    "input": {
+      "placeholder": "Please enter",
+      "must_input": "Required field",
+      "placeholderSearch": "Search",
+      "requiredSymbol": "*"
+    },
+    "select": {
+      "placeholder": "Please select"
+    },
+    "ui": {
+      "notReady": "Coming soon"
+    },
+    "emptyList": {
+      "title": "Sorry! No data"
+    },
+    "initializationService": {
+      "lifeMoment": "Life Moments",
+      "lifeTrajectory": "Life Trajectory"
+    },
+    "moreoptions": {
+      "manageUser": "User Management",
+      "edit": "Edit",
+      "delete": "Delete",
+      "resend": "Resend Invitation",
+      "inheritorShareToFd": "Share Inheritor Invitation"
+    },
+    "refresh": "Refreshing...",
+    "ageUnit": "years old",
+    "success": "Success",
+    "error": "Error",
+    "link": "Link copied",
+    "errorAtContactUs": "Failed to open email, please ensure has mail app installed on your device.",
+    "errorAtRoot": "The application has stopped running.",
+    "errorTitleAtRoot": "Device jailbreak detected, please use a safe device to run the app.",
+    "inheritorShareToFdMsg": "{{receiver_name}} Mr./Ms. Hello, {{sender_name}} has selected you as his Deep Soul App account inheritor. If {{sender_name}} suffers any accident, you can open his Deep Soul account and view his life experiences, beliefs, end-of-life wishes, etc. If you want to learn more, please contact {{sender_name}}, download Deep Soul App (also available on Apple App store or Google Play) to accept the inheritor invitation.",
+    "inheritorShareToFdTitle": "Inheritor Invitation",
+    "inheritorShareToFdAlert": {
+      "title": "Share Inheritor Invitation",
+      "message": "You can share the inheritor invitation with {{receiver_name}} by clicking the button below."
+    }
+  },
+  "authgear": {
+    "biometric": {
+      "ios": {
+        "localizedReason": "Use Face ID or Touch ID for authentication"
+      },
+      "android": {
+        "title": "Biometric Login",
+        "subtitle": "Use fingerprint or face recognition",
+        "description": "Please verify your identity to continue",
+        "negativeButtonText": "Cancel"
+      }
+    }
+  },
+  "finalChapter": {
+    "readonly": {
+      "organsDonorEmptyTitle": "The deceased's arrangement for organ donation is",
+      "palliativeCareEmptyTitle": "The deceased's arrangement for palliative care is",
+      "medicalPreferenceEmptyTitle": "The deceased's arrangement for medical preference is",
+      "enduringPowerOfAttorneyEmptyTitle": "The deceased's arrangement for enduring power of attorney is",
+      "ceremonyPreferenceEmptyTitle": "The deceased's arrangement for funeral ceremony is",
+      "coffinEmptyTitle": "The deceased's arrangement for coffin is",
+      "funeralEmptyTitle": "The deceased's arrangement for funeral method is",
+      "ashesEmptyTitle": "The deceased's arrangement for ashes handling is"
+    },
+    "arrange": {
+      "AGREE": "Agree",
+      "NOT_YET": "Undecided",
+      "NOT_AGREE": "Not agree",
+      "DID": "did",
+      "NOT_DID": "Not did",
+      "CUSTOM": "Custom option"
+    },
+    "main": {
+      "header": "Final Chapter",
+      "caption": "\"Talking about life and death is human nature.\" Avoid letting your loved ones be at a loss when you pass away. Record your end-of-life wishes now so they can arrange things according to your wishes and leave no regrets.",
+      "caption_href_n": "Learn more",
+      "learnMore": "More related information: "
+    },
+    "palliativeCare": {
+      "header": "Palliative Care",
+      "header_r": "Save",
+      "caption": "Palliative care is a holistic approach focused on relieving the suffering of patients with advanced illness and improving their quality of life.",
+      "caption_href": "https://656carer.com/tips/?taxonomy=stage-carer-section&name=e0022",
+      "form_field1": "Your arrangement for palliative care is",
+      "form_field2": "Remarks",
+      "form_field3": "Last updated date",
+      "form_field4": "Contact organization",
+      "select1": "Agree",
+      "select2": "Disagree",
+      "select3": "Undecided"
+    },
+    "medicalPreference": {
+      "header": "Advance Medical Directive",
+      "header_r": "Save",
+      "caption": "An advance medical directive is a legal document in which a patient specifies in advance the medical measures they wish or do not wish to receive in future medical situations.",
+      "caption_href": "https://www.healthbureau.gov.hk/cn/press_and_publications/otherinfo/241100_adlto/index.html",
+      "form_field1": "Your arrangement for advance medical directive is",
+      "form_field2": "Remarks",
+      "form_field3": "Last updated date",
+      "select1": "Done",
+      "select2": "Not done",
+      "select3": "Undecided"
+    },
+    "enduringPowerOfAttorney": {
+      "header": "Enduring Power of Attorney",
+      "header_r": "Save",
+      "caption": "An enduring power of attorney is a legal document authorizing someone to make decisions on your behalf regarding health or financial matters, even if you lose capacity.",
+      "caption_href": "https://www.doj.gov.hk/tc/archive/enduring_powers_of_attorney.html",
+      "form_field1": "Your arrangement for making an enduring power of attorney is",
+      "form_field2": "Remarks",
+      "form_field3": "Last updated date",
+      "select1": "Done",
+      "select2": "Not done",
+      "select3": "Undecided"
+    },
+    "ceremonyPreference": {
+      "header": "Funeral Ceremony",
+      "header_r": "Save",
+      "caption": "A funeral ceremony is used to commemorate and bid farewell to the deceased.",
+      "caption_href": "https://www.fehd.gov.hk/tc_chi/cc/die_todo_c.pdf",
+      "form_field1": "Your arrangement for the funeral ceremony is",
+      "form_field2": "Remarks",
+      "form_field3": "Last updated date",
+      "select1": "Buddhism",
+      "select1_href": "https://eternalhse.hk/%E9%81%93%E6%95%99%E5%96%AA%E7%A6%AE%E8%88%87%E4%BD%9B%E6%95%99%E5%96%AA%E7%A6%AE%E7%9A%84%E5%88%86%E5%88%A5/",
+      "select2": "Taoism",
+      "select2_href": "https://memorialpark.hk/%E9%81%93%E6%95%99%E7%9A%84%E5%96%AA%E8%91%AC%E7%A6%AE%E5%84%80%E6%B5%81%E7%A8%8B/",
+      "select3": "Christianity",
+      "select3_href": "https://whitelily.com.hk/tc/services/funeral-arrangements/",
+      "select4": "Undecided",
+      "select5": "Custom option"
+    },
+    "coffin": {
+      "header": "Coffin",
+      "header_r": "Save",
+      "caption": "The choice of coffin can be considered from needs, budget, and cultural or religious customs.",
+      "caption_href": "https://whitelily.com.hk/tc/resources/%e5%85%a8%e9%9d%a2%e4%ba%86%e8%a7%a3%e5%b8%82%e5%a0%b4%e4%b8%8a%e4%b8%8d%e5%90%8c%e6%a3%ba%e6%9c%a8%e7%a8%ae%e9%a1%9e%e3%80%81%e5%83%b9%e9%8c%a2%e8%88%87%e9%81%b8%e8%b3%bc%e9%87%8d%e9%bb%9e/",
+      "form_field1": "Your arrangement for the coffin is",
+      "form_field2": "Remarks",
+      "form_field3": "Last updated date",
+      "select1": "Chinese style",
+      "select1_href": "https://whitelily.com.hk/tc/resources/%e5%85%a8%e9%9d%a2%e4%ba%86%e8%a7%a3%e5%b8%82%e5%a0%b4%e4%b8%8a%e4%b8%8d%e5%90%8c%e6%a3%ba%e6%9c%a8%e7%a8%ae%e9%a1%9e%e3%80%81%e5%83%b9%e9%8c%a2%e8%88%87%e9%81%b8%e8%b3%bc%e9%87%8d%e9%bb%9e/",
+      "select2": "Western style",
+      "select2_href": "https://whitelily.com.hk/tc/resources/%e5%85%a8%e9%9d%a2%e4%ba%86%e8%a7%a3%e5%b8%82%e5%a0%b4%e4%b8%8a%e4%b8%8d%e5%90%8c%e6%a3%ba%e6%9c%a8%e7%a8%ae%e9%a1%9e%e3%80%81%e5%83%b9%e9%8c%a2%e8%88%87%e9%81%b8%e8%b3%bc%e9%87%8d%e9%bb%9e/",
+      "select3": "Eco-friendly",
+      "select3_href": "https://funeralservices.tungwahcsd.org/eco-coffins",
+      "select4": "Undecided",
+      "select5": "Custom option"
+    },
+    "funeral": {
+      "header": "Funeral Method",
+      "header_r": "Save",
+      "caption": "Ways to arrange a farewell ceremony, including burial and cremation.",
+      "caption_href": "https://christfuneral.org/%e7%81%ab%e5%8c%96%e3%80%81%e5%9c%9f%e8%91%ac%e3%80%81%e6%b5%b7%e8%91%ac%ef%bc%9a%e9%a6%99%e6%b8%af%e6%ae%af%e5%84%80%e7%9a%84%e9%81%b8%e6%93%87%e8%88%87%e7%a6%81%e5%bf%8c%e5%85%a8%e8%a7%a3%e6%9e%90/2025/02",
+      "form_field1": "Your arrangement for the funeral method is",
+      "form_field2": "Remarks",
+      "form_field3": "Last updated date",
+      "select1": "Cremation",
+      "select1_href": "https://zh.wikipedia.org/zh-tw/%E7%81%AB%E8%91%AC",
+      "select2": "Burial",
+      "select2_href": "https://www.fehd.gov.hk/tc_chi/cc/land.html",
+      "select3": "Undecided",
+      "select4": "Custom option"
+    },
+    "ashes": {
+      "header": "Ashes Handling",
+      "header_r": "Save",
+      "caption": "Refers to the process of storing, placing, or scattering the ashes left after cremation.",
+      "caption_href": "https://www.peacefulhome.org.hk/copy-of-3",
+      "form_field1": "Your arrangement for ashes handling is",
+      "form_field2": "Remarks",
+      "form_field3": "Last updated date",
+      "select1": "Columbarium",
+      "select1_href": "https://www.fehd.gov.hk/tc_chi/cc/about_niche.html",
+      "select2": "Memorial garden scattering",
+      "select2_href": "https://www.fehd.gov.hk/tc_chi/cc/ashes.html",
+      "select3": "Sea scattering",
+      "select3_href": "https://www.greenburial.gov.hk/tc/scattering-cremains-sea/intro.html",
+      "select4": "Ashes jewelry",
+      "select4_href": "https://www.algordanza.com.hk/zh-hk/algordanza-memorial-diamonds",
+      "select5": "Undecided",
+      "select6": "Custom option"
+    }
+  },
+  "setting": {
+    "profile_update": {
+      "header": "Profile",
+      "before_use": "Please edit your profile before you start using.",
+      "call_at": "Title",
+      "mr": "Mr.",
+      "miss": "Ms.",
+      "last_name": "Last Name",
+      "first_name": "First Name",
+      "nick_name": "Nick Name",
+      "birthday": "Birthday",
+      "success": "Profile updated successfully",
+      "failTitle": "Error",
+      "fail": "Update failed profile, please try again later"
+    },
+    "profile": {
+      "header": "Life Management",
+      "tabbar-l": "Legacy Planning",
+      "tabbar-r": "Mini Program",
+      "caption1": "Life Planning",
+      "caption2": "Talking about life and death is human nature.",
+      "caption3": "Personal Exploration",
+      "caption4": "Innate Personality",
+      "lifePlanTitle1": "Secret Base",
+      "lifePlanTitle2": "Health Monitoring",
+      "lifePlanTitle3": "Say Something",
+      "lifePlanTitle4": "Life Summary Table",
+      "lifePlanTitle5": "Legacy in the World",
+      "lifePlanTitle6": "Final Chapter",
+      "lifePlanTitle7": "Life Experience",
+      "lifePlanSubTitle1": "Multiple Unlock Projects",
+      "lifePlanSubTitle2": "Record health changes, self-reminder",
+      "lifePlanSubTitle3": "Delayed confession, four paths of life",
+      "lifePlanSubTitle4": "Self-reflection and evaluation",
+      "lifePlanSubTitle5": "Leave the most precious to...",
+      "lifePlanSubTitle6": "Final chapter planning",
+      "personalExplorationTitle1": "Self-awareness",
+      "personalExplorationTitle2": "Hobbies",
+      "personalExplorationTitle3": "Strengths/Weaknesses",
+      "personalExplorationTitle4": "Wishes",
+      "personalExplorationTitle5": "Ideals/Dreams",
+      "personalExplorationTitle6": "Innate Personality",
+      "personalExplorationTitle7": "Acquired Beliefs",
+      "personalityTitle1": "Zodiac Sign",
+      "personalityTitle2": "Chinese Zodiac",
+      "personalityTitle3": "16 Personality Types",
+      "personalityTitle4": "Enneagram",
+      "personalityTitle5": "Blood Type Analysis",
+      "personalityTitle6": "DNA Analysis",
+      "personalityTitle7": "Fingerprint Code"
+    },
+    "user_setting": {
+      "main": {
+        "header": "Settings",
+        "cate1": "Post Settings",
+        "cate1ls1": "Custom Life Moment Category",
+        "cate1ls2": "Viewable Users",
+        "cate1ls3": "Custom Life Track Category",
+        "cate2": "Your Account",
+        "cate2ls1": "Biometric Login",
+        "cate2ls2": "Notifications",
+        "cate2ls3": "Reset Login Password",
+        "cate2ls4": "Change Phone Number",
+        "cate3": "More Info & Support",
+        "cate3ls1": "Language",
+        "cate3ls2": "Terms of Service",
+        "cate3ls3": "Privacy Policy",
+        "cate3ls4": "Contact Us",
+        "cate3ls5": "About Us",
+        "cate4ls1": "Delete Account",
+        "cate4ls2": "Logout",
+        "versionNumber": "Version Number"
+      },
+      "lunchPostSetting": {},
+      "account": {},
+      "moreInfoSupport": {},
+      "deleteAccount": {
+        "title": "Delete Account",
+        "message": "Are you sure you want to delete your account?",
+        "confirm": "Confirm",
+        "cancel": "Cancel"
+      },
+      "pushNotification": {
+        "updatePushNotification": "Update Permission",
+        "updatePushNotificationMessage": "Please go to settings to update notification permission.",
+        "title": "Notification Permission Not Enabled",
+        "message": "Please go to settings to enable notification permission to receive push notifications.",
+        "cancel": "Cancel",
+        "setting": "Go to Settings"
+      }
+    },
+    "manageUser": {
+      "header_inedit_r": "Save",
+      "submitFailed": "Save failed"
+    }
+  },
+  "secretBase": {
+    "main": {
+      "header": "Secret Base",
+      "caption1": "We are committed to protecting your information and respecting your privacy. Therefore, you need to log in to access this page.",
+      "bs_caption1": "Secure asset record solution",
+      "bs_caption2": "We are committed to protecting your information and respecting your privacy. Therefore, you need to log in to access this page.",
+      "bs_caption3": "Continuing will charge you, and your subscription will automatically renew at the same price until you cancel it in the App Store settings. You also agree to our terms.",
+      "bs_subscription_feature1": "You can organize multiple bank accounts here",
+      "bs_subscription_feature2": "You can organize multiple property information here",
+      "bs_subscription_feature3": "Record safe deposit box address/key",
+      "bs_subscription_feature4": "Record your secrets, let your soul find a private space",
+      "bs_btn": "HK$8/month, HK$68/year",
+      "select_plan": "Select Plan",
+      "emptyTitle": "No information available"
+    },
+    "bankAccount": {
+      "header": "Bank Account",
+      "header_r": "Add",
+      "header_inedit": "Bank Account",
+      "header_inedit_r": "Save",
+      "form_field1": "Bank Name",
+      "form_field2": "Account Number",
+      "form_field3": "Currency",
+      "bs_bank_title": "Bank Name",
+      "bs_currency_title": "Currency",
+      "emptySubtitle": "You can organize multiple bank accounts here"
+    },
+    "property": {
+      "header": "Property",
+      "header_r": "Add",
+      "header_inedit": "Property",
+      "header_inedit_r": "Save",
+      "form_field1": "Property Name",
+      "form_field2": "Address",
+      "form_field3": "Remarks",
+      "emptySubtitle": "You can organize multiple property information here"
+    },
+    "safetyDepositBox": {
+      "header": "Safe Deposit Box",
+      "header_r": "Add",
+      "header_inedit": "Safe Deposit Box",
+      "header_inedit_r": "Save",
+      "form_field1": "Safe Deposit Box Name",
+      "form_field2": "How to Open",
+      "form_field3": "Safe Deposit Box Address",
+      "form_field4": "Remarks",
+      "emptySubtitle": "Address/Key"
+    },
+    "confidentialEvent": {
+      "header": "Confidential Event",
+      "header_r": "Add",
+      "header_inedit": "Confidential Event",
+      "header_inedit_r": "Save",
+      "form_field1": "Event Name",
+      "form_field2": "Event Details",
+      "emptySubtitle": "Record your secrets, let your soul find a private space"
+    }
+  },
+  "shareLove": {
+    "main": {
+      "header": "Legacy in the World",
+      "caption1": "Your loved ones can inherit your life experiences, beliefs, and end-of-life wishes in the app... Set it up now so they can better understand you.",
+      "caption2": "List of accounts for which I am designated as an inheritor",
+      "emptyTitle": "No information available"
+    },
+    "family_office": {
+      "header": "Family office",
+      "header_r1": "Next page",
+      "header_r2": "Edit",
+      "header_inedit": "Family office",
+      "header_inedit_r": "Save",
+      "faq_data": [
+        {
+          "question": "What is a family office?",
+          "answer": "A family office is a private institution that provides comprehensive wealth management and services to high-net-worth individuals or families. Its primary purpose is to help families manage their wealth, pass on assets, and achieve their long-term goals. Family offices are generally divided into two types:"
+        },
+        {
+          "question": "",
+          "answer": [
+            {
+              "description": "Single Family Office: Serves only one family and is highly customized."
+            },
+            {
+              "description": "Multi-family offices: Serving multiple families at a lower cost, but may not be as personalized as a single-family office."
+            }
+          ]
+        }
+      ],
+      "faq_question": "Information about family offices: ",
+      "faq_answer": "Learn more",
+      "faq_href": "https://www.familyofficehk.gov.hk/zh-hk/fohk-team-help/frequently-asked-questions-faq/index.html",
+      "form_data": [
+        {
+          "k": "did_family_office",
+          "question": "Have you established a family office？",
+          "answer": "No"
+        },
+        {
+          "k": "did_family_office_date",
+          "question": "Date of establishment",
+          "answer": "—"
+        },
+        {
+          "k": "family_office_name",
+          "question": "Family office name",
+          "answer": "—"
+        },
+        {
+          "k": "registeration_address",
+          "question": "Registered address",
+          "answer": "—"
+        },
+        {
+          "k": "contact_person",
+          "question": "Family Office Contact",
+          "answer": "—"
+        },
+        {
+          "k": "mobile",
+          "question": "Contact phone number",
+          "answer": "—"
+        },
+        {
+          "k": "comment",
+          "question": "Remark",
+          "answer": "—"
+        },
+        {
+          "k": "updated_at",
+          "question": "Last updated date",
+          "answer": "—"
+        }
+      ],
+
+      "form_field1": "Have you established a family office？",
+      "form_field2": "Date of establishment",
+      "form_field3": "Family office name",
+      "form_field4": "Registered address",
+      "form_field5": "Family Office Contact",
+      "form_field6": "Contact phone number",
+      "form_field7": "Remark",
+      "form_field8": "Last updated date",
+      "created_t": "Yes",
+      "created_f": "No"
+    },
+    "trust": {
+      "header": "Trust",
+      "header_r1": "Next page",
+      "header_r2": "Edit",
+      "header_inedit": "Trust",
+      "header_inedit_r": "Save",
+      "faq_data": [
+        {
+          "question": "What is a trust?",
+          "answer": "A trust is a legal arrangement whereby one party, called the grantor, transfers property or assets to another party, called the trustee. The trustee then manages these assets according to the terms of the trust deed for the benefit of designated beneficiaries or to achieve a specific purpose. The core characteristic of a trust is the separation of ownership of assets from beneficial ownership. The trustee is legally obligated to manage the assets in accordance with the trust's purpose."
+        },
+        {
+          "question": "A trust typically involves the following key roles:",
+          "answer": [
+            {
+              "description": "Grantor: The person who provides assets and establishes the trust."
+            },
+            {
+              "description": "Trustee: The person or institution responsible for managing trust assets and enforcing the terms of the trust."
+            },
+            {
+              "description": "Beneficiary: The person who receives the income or eventual distribution of trust assets."
+            }
+          ]
+        }
+      ],
+      "faq_question": "Information about trusts: ",
+      "faq_answer": "Learn more",
+      "faq_href": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E8%A8%97_(%E6%B3%95%E5%BE%8B)",
+      "form_data": [
+        {
+          "k": "did_trust",
+          "question": "Has a trust been established?",
+          "answer": "No"
+        },
+        {
+          "k": "did_trust_date",
+          "question": "Date of establishment",
+          "answer": "—"
+        },
+        {
+          "k": "trust_name",
+          "question": "Trust company name",
+          "answer": "—"
+        },
+        {
+          "k": "contact_person",
+          "question": "Contact or responsible person name",
+          "answer": "—"
+        },
+        {
+          "k": "mobile",
+          "question": "Telephone",
+          "answer": "—"
+        },
+        {
+          "k": "settlor",
+          "question": "settlor",
+          "answer": "—"
+        },
+        {
+          "k": "beneficiary",
+          "question": "beneficiary",
+          "answer": "—"
+        },
+        {
+          "k": "comment",
+          "question": "Remark",
+          "answer": "—"
+        },
+        {
+          "k": "updated_at",
+          "question": "Last updated date",
+          "answer": "—"
+        }
+      ],
+
+      "form_field1": "Has a trust been established?",
+      "form_field2": "Date of establishment",
+      "form_field3": "Trust company name",
+      "form_field4": "Contact or responsible person name",
+      "form_field5": "Telephone",
+      "form_field6": "settlor",
+      "form_field7": "beneficiary",
+      "form_field8": "Remark",
+      "form_field9": "Last updated date",
+      "created_t": "Yes",
+      "created_f": "No"
+    },
+    "user_inheritor": {
+      "header": "Memorial Account Heirs",
+      "header_r": "Add",
+      "header_inedit": "Memorial Account Heirs",
+      "header_inedit_r": "Contacts",
+      "header_save": "Save",
+      "caption1": "Your loved ones can inherit your life experiences, beliefs, and end-of-life wishes in the app... Set it up now so they can better understand you.",
+      "caption2": "You can set up to 5 people. If you want to set more than 5, each additional person requires an administrative and data storage fee. The fee depends on the user's storage usage. For details, please email us.",
+      "status1": "Invited",
+      "status2": "Inviting",
+      "status3": "Expired",
+      "status4": "Rejected",
+      "form_caption1": "We will send an SMS to the invited inheritor. The inheritor must register and accept the invitation within 7 days. After 7 days, the link will expire and you will need to invite again.",
+      "form_caption2": "Inheritor Viewing Permissions",
+      "form_field1": "Inheritor's Phone Number",
+      "form_field2": "Last Name",
+      "form_field3": "First Name",
+      "form_field4": "Grant All Permissions",
+      "form_field5": "\"Legacy in the World\"",
+      "form_field6": "Can Announce Obituary",
+      "form_field7": "\"My Life Experience\" and \"Life Line\"",
+      "form_field8": "\"Secret Base\"",
+      "form_field9": "\"Health Monitoring\"",
+      "form_field10": "\"Say Something\"",
+      "form_field11": "\"Life Summary Table\"",
+      "form_field12": "\"Final Chapter\"",
+      "form_field13": "\"Personal Exploration\"",
+      "form_field14": "Grant All Permissions",
+      "form_btn": "Invite",
+      "accept": "Accept",
+      "reject": "Reject",
+      "emptySubtitle": "Your loved ones can inherit your life experiences, beliefs, and end-of-life wishes in the app... Set it up now so they can better understand you."
+    },
+    "pass_away_info": {
+      "header": "Accounts I Inherit",
+      "caption": "List of accounts for which I am designated as an inheritor. I can report here whether the user has passed away.",
+      "form_caption1": "Last updated date: ",
+      "form_caption2": "Memorial Account",
+      "form_caption3": "Active User",
+      "form_caption4": "Under verification",
+      "bs_caption1": "Status Confirmation",
+      "bs_caption2": "To ensure we provide the best service and support, if you report a user as deceased, you will need to provide relevant documents. Our staff will contact you and verify the details. Once confirmed, the inheritor will be able to see the account data permitted by the deceased.",
+      "bs_btn1": "Report User Deceased",
+      "bs_btn2": "No, everything is fine",
+      "bs_r_header": "Report User Deceased",
+      "bs_r_header_l": "Cancel",
+      "bs_r_caption1_start": "We are deeply saddened to learn of ",
+      "bs_r_caption1_end": "'s passing. To continue providing service and support, we hope to receive confirmation from you or another close relative to ensure the inherited account is properly handled. Please provide the necessary information, and we will fully assist you through this process.",
+      "bs_r_caption2": "If the inheritor wishes to inherit the deceased user's account as soon as possible, the following must be provided:",
+      "bs_r_caption3": "(The authorized inherited account may contain the deceased's \"Final Chapter\", \"Legacy in the World\" arrangements, obituary announcements, and access to the deceased's \"Life Experience, Life Line\", \"Secret Base\", \"Life Planning\", \"Personal Exploration\", \"Acquired Beliefs\", etc.)",
+      "bs_r_ls1": "Verified copy of death certificate",
+      "bs_r_ls2": "Cancelled ID of the deceased",
+      "bs_r_ls3": "Proof of relationship between the deceased and inheritor",
+      "bs_r_ls4": "Inheritor's identity document",
+      "bs_r_form_field1": "Time of death",
+      "bs_r_form_field2": "Verified copy of death certificate",
+      "bs_r_form_field3": "Cancelled ID of the deceased",
+      "bs_r_form_field4": "Proof of relationship between the deceased and inheritor",
+      "bs_r_form_field5": "Inheritor's identity document",
+      "bs_r_btn": "Next",
+      "bs_p_header": "Choose Inherited Account Plan",
+      "bs_p_caption1": "If it is finally confirmed that the deceased is still alive, or the documents submitted are not authentic, the paid fee will not be refunded and may be reported.",
+      "bs_p_caption2": "",
+      "verify": "Please wait until all document verified"
+    },
+    "user_testament": {
+      "header": "Make a Will",
+      "header_r1": "Next Page",
+      "header_r2": "Edit",
+      "header_inedit": "Will",
+      "header_inedit_r": "Save",
+      "faq_data": [
+        {
+          "question": "What is a will?",
+          "answer": "A will is a legal document that records how a person wishes to distribute their property and care for their children after death. A will can specify property heirs, executors, and other specific wishes."
+        },
+        {
+          "question": "Benefits of making a will",
+          "answer": [
+            {
+              "description": "Property distribution: Clearly specify who will inherit your property to avoid disputes among family members."
+            },
+            {
+              "description": "Protection for minor children: Appoint guardians for minor children to ensure they are well cared for."
+            },
+            {
+              "description": "Legal protection: Ensure your wishes are legally protected and enforced, avoiding legal disputes."
+            },
+            {
+              "description": "Reduce burden: Allow your family to handle affairs according to the will after your death, reducing their stress and burden."
+            },
+            {
+              "description": "Personal wishes: Can include special last wishes or funeral plans to ensure your values and wishes are carried on."
+            }
+          ]
+        }
+      ],
+      "faq_question": "Information about making a will: ",
+      "faq_answer": "Learn more",
+      "faq_href": "https://www.organdonation.gov.hk/tc/about_organ_donation.html",
+      "form_data": [
+        {
+          "k": "did_testament",
+          "question": "Have you already made a will?",
+          "answer": "Not yet"
+        },
+        {
+          "k": "did_testament_date",
+          "question": "Date of making",
+          "answer": "—"
+        },
+        {
+          "k": "testament_store_in",
+          "question": "Where is the will stored",
+          "answer": "—"
+        },
+        {
+          "k": "comment",
+          "question": "Remarks",
+          "answer": "—"
+        },
+        {
+          "k": "updated_at",
+          "question": "Last updated date",
+          "answer": "—"
+        }
+      ],
+
+      "form_field1": "Have you already made a will?",
+      "form_field2": "Date of making",
+      "form_field3": "Where is the will stored",
+      "form_field4": "Remarks",
+      "form_field5": "Last updated date",
+      "created_t": "Done",
+      "created_f": "Not yet"
+    },
+    "phone_beneficiaries": {
+      "header": "Mobile Beneficiary",
+      "header_r": "Add",
+      "header_inedit": "Mobile Beneficiary",
+      "header_inedit_r": "Save",
+      "faq_data": [
+        {
+          "question": "",
+          "answer": "A mobile beneficiary can access and download the data stored on your phone after you pass away. You can first submit a beneficiary to Apple or Google, and record who your beneficiary is on this page."
+        }
+      ],
+      "ref_data1": [
+        {
+          "t": "span",
+          "a": "How to add a legacy contact for Apple ID:"
+        },
+        {
+          "t": "a",
+          "a": "Learn more",
+          "href": "https://support.apple.com/en-us/102631"
+        }
+      ],
+      "ref_data2": [
+        {
+          "t": "span",
+          "a": "How to set up Google Inactive Account Manager:"
+        },
+        {
+          "t": "a",
+          "a": "Learn more",
+          "href": "https://support.google.com/accounts/answer/3036546?hl=en&sjid=8801110958703581035-NC"
+        }
+      ],
+      "form_caption1": "For summary record only, please check the relevant platform for details",
+      "form_caption2": "Last updated date:",
+      "form_field1": "Account platform",
+      "form_field2": "Surname",
+      "form_field3": "First name",
+      "form_field4": "Contact number",
+      "form_field5": "Relationship"
+    },
+    "insurance_beneficiaries": {
+      "header": "Insurance Beneficiary",
+      "header_r": "Add",
+      "header_inedit": "Insurance Beneficiary",
+      "header_inedit_r": "Save",
+
+      "form_caption1": "For summary record only, please check with the relevant insurance company for details",
+      "form_caption2": "Last updated date:",
+      "form_field1": "Insurance company name",
+      "form_field2": "Beneficiary surname",
+      "form_field3": "First name",
+      "form_field4": "Beneficiary relationship"
+    },
+    "goods_donor": {
+      "header": "Donation Organization",
+      "header_r": "Add",
+      "header_inedit": "Donation Organization",
+      "header_inedit_r": "Save",
+      "addNewError": "Maximum 5 records",
+      "form_caption1": "For summary record only, please check with the relevant organization for details",
+      "form_caption2": "Last updated date:",
+
+      "form_field1": "Donation item photo",
+      "form_field2": "Donation property information",
+      "form_field3": "Recipient organization"
+    },
+    "organs_donor": {
+      "header": "Organ Donation",
+      "header_inedit_c": "Your Organ Donation Plan",
+      "header_inedit_l": "Cancel",
+      "header_inedit_r": "Save",
+      "form_caption1": "Last updated date:",
+      "form_field1": "Your arrangement for organ donation?",
+      "form_field2": "Contact organization",
+      "form_field3": "Remarks",
+      "select1": "Yes",
+      "select2": "No",
+      "select3": "Undecided",
+
+      "faq_data": [
+        {
+          "question": "Organ donation information",
+          "answer": "Organ donation can save many lives. One donor can help up to 8 people regain new life.",
+          "t": "a",
+          "a": "Learn more",
+          "href": "https://www.organdonation.gov.hk/tc/about_organ_donation.html"
+        },
+        {
+          "question": "Common organs that can be donated",
+          "answer": "Heart, lung, liver, kidney, pancreas, and small intestine"
+        },
+        {
+          "question": "Organ donation process",
+          "answer": "1. Donor signs organ donation consent form; \n2. Organ donation institution performs organ removal surgery; \n3. Organ transplant surgery."
+        }
+      ],
+      "ref_data1": [
+        {
+          "t": "a",
+          "a": "Learn more",
+          "href": "https://www.organdonation.gov.hk/tc/about_organ_donation.html"
+        }
+      ]
+    },
+    "love_left_in_the_world": {
+      "header": "Legacy Notes",
+      "header_r": "Add",
+      "header_inedit": "Legacy Notes",
+      "header_inedit_r": "Save",
+      "form_field1": "Title",
+      "form_field2": "Content",
+      "form_caption1": "Last updated date:"
+    }
+  },
+  "personalLifeOverviewChart": {
+    "main": {
+      "header": "Life Summary Table",
+      "caption": "Reflect on the meaning and value of your life, and hope to share your past life with everyone at the farewell ceremony.",
+      "cate1": "Ten sentences to describe yourself",
+      "cate2": "My life value",
+      "cate3": "Life insights",
+      "cate4": "My epitaph",
+      "cate5": "My favorite headshot",
+      "empty": "No data",
+      "emptyTitle": "No information available"
+    },
+    "describe_yourself_ten_sentences": {
+      "header": "Write 10 sentences about you",
+      "header_inedit": "Write 10 sentences about you",
+      "header_inedit_r": "Save",
+      "form_field1": "Content",
+      "form_field2": "Recording",
+      "form_field3": "Photo",
+      "overTen": "More than ten sentences"
+    },
+    "value_of_life": {
+      "header": "My life value",
+      "header_inedit": "My life value",
+      "header_inedit_r": "Save",
+      "form_field1": "Content"
+    },
+    "life_insights": {
+      "header": "Life insights",
+      "header_inedit": "Life insights",
+      "header_inedit_r": "Save",
+      "form_field1": "Content"
+    },
+    "epitaph": {
+      "header": "My epitaph",
+      "header_inedit": "My epitaph",
+      "header_inedit_r": "Save",
+      "form_field1": "Content"
+    },
+    "favorite_headshot": {
+      "header": "My favorite headshot",
+      "title": "It is recommended that you choose a favorite photo every year. Then the farewell photo will be your favorite one recently, and your family won't have to worry about it.",
+      "form_field1": "Enter the age in the photo",
+      "bs_title1": "Choose my favorite headshot",
+      "bs_title2": "Photo already exists",
+      "bs_title3": "Photo already change",
+      "bs_btn_update": "Upload photo",
+      "age": "Age",
+      "select_age_error": "The selected age must be between 1 and ",
+      "last": "No more content",
+      "askingAuth": "Photo Album Permission Required",
+      "msg": "Please allow the app to access your photo album.",
+      "confirmDeleteTitle": "Confirm Delete Headshot",
+      "confirmDeleteMsg": "Are you sure you want to delete this headshot? This action cannot be undone.",
+      "delete": "DELETE",
+      "cancel": "CANCEL"
+    }
+  },
+  "splash": {
+    "message": "Life is impermanent, leave no regrets. Keep the true self, absolute privacy.",
+    "start_button": "Start"
+  },
+  "tabbar": {
+    "home": "Home",
+    "life_flow": "My Life Experience",
+    "profile": "Life Management"
+  },
+  "errors": {
+    "30001": "You can not delete this inheritor, because the inheritor has submit your proof of dead",
+    "idle": {
+      "title": "Auto Logout",
+      "message": "You have been logged out automatically because you have not been active for 30 minutes.",
+      "warning": "For security reasons, a limited time setting is set. Are you using it now?"
+    },
+    "deleted_account": "Deleted Account",
+    "phone_number_not_allowed_self": "Cannot use your own phone number",
+    "phone": {
+      "hk": "Phone number must be exactly 8 digits",
+      "cn": "Phone number must be exactly 11 digits",
+      "us": "Phone number must be exactly 10 digits",
+      "general": "Phone number must be 5-15 digits"
+    },
+    "maintenance": {
+      "title": "System Maintenance"
+    },
+    "force_upgrade": {
+      "title": "Update Required",
+      "button": "Update Now"
+    },
+    "title": "Error",
+    "tip": "Tip",
+    "max_length": "Maximum {{max}} characters",
+    "date_format": "Date format must be DD/MM/YYYY",
+    "date_before_now": "Date must be before today",
+    "required": {
+      "title": "Required",
+      "message": "Please select a Readable date"
+    },
+    "mediaPicker": {
+      "errorMsg": "Unable to select media file. Please try again.",
+      "permission": "Camera permission is required to take photos or videos",
+      "maxSize": "Please select a file smaller than 400MB"
+    },
+    "networkError": {
+      "title": "Network Error",
+      "message": "Unable to connect to the server. Please check your network connection and try again."
+    },
+    "authError": {
+      "title": "Authentication Error",
+      "message": "Your login session has expired or you do not have permission. Please log in again."
+    },
+    "validationError": {
+      "title": "Data Error",
+      "message": "Some of the data you entered is invalid. Please check and try again."
+    },
+    "serverError": {
+      "title": "Server Error",
+      "message": "There is a problem with the server. We are fixing it."
+    },
+    "notFoundError": {
+      "title": "Not Found",
+      "message": "The requested resource could not be found."
+    },
+    "unknownError": {
+      "title": "Unknown Error",
+      "message": "An unexpected error occurred. Please try again later."
+    },
+    "alert": {
+      "ok": "OK",
+      "retry": "Retry",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "biometricNotSupported": "Device does not support biometric login",
+    "network": "Unable to connect to the server. Please check your network connection.",
+    "authgear_init_error": "Initialization failed. Please try again later.",
+    "auth": "You need to log in again to continue.",
+    "server": "The server encountered a problem. Please try again later.",
+    "notFound": "The requested information could not be found.",
+    "unknown": "There was a problem. Please try again.",
+    "validation": "Invalid {{field}}: {{message}}.",
+    "pageNotExist": "The page does not exist.",
+    "form": {
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "passwordMismatch": "Passwords do not match.",
+      "invalidFormat": "Invalid format",
+      "age": "Age must be between 0 and your age"
+    },
+    "api": {
+      "timeout": "Request timed out. Please try again.",
+      "unavailable": "Service temporarily unavailable."
+    },
+    "imagePicker": {
+      "errorMsg": "Unable to select image, please try again",
+      "maxFiles": "You can upload up to {{maxFiles}} files"
+    },
+    "videoPicker": {
+      "errorMsg": "Unable to select video, please try again",
+      "maxFiles": "You can upload up to {{maxFiles}} files"
+    },
+    "forceLogout": {
+      "title": "Force Logout",
+      "message": "Your login session has expired. Please log in again."
+    },
+    "permission": {
+      "shareInvitation": {
+        "message": "I’d love to share my inner journey with you. Just take a few minutes in App Store/ Google Play download and sign up for Deep Soul, and you can experience it with me. 🥰",
+        "invite": "Invite",
+        "invitePopupTitle": "Invite User",
+        "invitePopupMessage": "This user has not registered Deep Soul. Do you want to invite him?",
+        "invitePopupInviteBtn": "Invite"
+      },
+      "editGroup": {
+        "title": "Edit Group Name",
+        "message": "Please enter a new group name",
+        "errorUpdate": "An error occurred while updating the group, please try again later"
+      },
+      "deleteGroup": {
+        "title": "Confirm Delete Group",
+        "message": "Are you sure you want to delete the group \"{{groupName}}\"? This action cannot be undone.",
+        "errorDelete": "An error occurred while deleting the group, please try again later"
+      },
+      "editUser": {
+        "errorNotFound": "The permission group to which the user belongs could not be found, please try again later"
+      },
+      "deleteUser": {
+        "title": "Confirm Delete User",
+        "message": "Are you sure you want to delete user {{userName}}? This action cannot be undone.",
+        "errorDelete": "An error occurred while deleting the user, please try again later"
+      }
+    },
+    "user_inheritor": {
+      "contact_not_found": "No contact found",
+      "reject_permission": "User refused to grant contact permission"
+    }
+  },
+  "post": {
+    "lifeFlow": {
+      "headerTitle": "My Life Experience",
+      "filter": {
+        "selectDate": "Select Date",
+        "allDates": "All Dates",
+        "lastWeek": "Last Week",
+        "lastMonth": "Last Month",
+        "customRange": "Custom Date Range",
+        "unknown": "Unknown Filter",
+        "allMoods": "Select Mood",
+        "momentTags": "Life Moments Tags",
+        "trackTags": "Life Trajectory Tags",
+        "lifeMomentTab": "Life Moments",
+        "lifeTrackTab": "Life Trajectories"
+      }
+    },
+    "tabLifeMoment": {
+      "loading": "Loading...",
+      "empty": "No content matching the criteria"
+    },
+    "postCard": {
+      "draft": "Draft",
+      "noTitle": "No title",
+      "noContent": "No content",
+      "info": "Content Details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleteSuccessTitle": "Success",
+      "deleteSuccessMsg": "Post deleted successfully",
+      "deleteErrorTitle": "Error",
+      "deleteErrorMsg": "An error occurred while deleting the post, please try again later",
+      "confirmDeleteTitle": "Confirm Delete Post",
+      "confirmDeleteMsg": "Are you sure you want to delete this post? This action cannot be undone.",
+      "cancel": "Cancel",
+      "viewMore": " …See more",
+      "notShared": "Not shared",
+      "noReply": "No response yet",
+      "Reply": "Reply",
+      "Response": "Response",
+      "Continue": "Add response",
+      "numOfReplies_zero": "{{count}} response",
+      "numOfReplies_one": "{{count}} response",
+      "numOfReplies_other": "{{count}} responses",
+      "confirmDeleteReplyTitle": "Confirm Delete Response",
+      "confirmDeleteReplyMsg": "Are you sure you want to delete this response? This action cannot be undone.",
+      "deleteErrorReplyTitle": "Error",
+      "deleteErrorReplyMsg": "An error occurred while deleting the response, please try again later",
+      "updateErrorReplyTitle": "Error",
+      "updateErrorReplyMsg": "An error occurred while updating the response, please try again later",
+      "lifeChartHeaderTitle": "My Life Experience",
+      "typeMessage": "Type a message",
+      "editMessage": "Edit Message"
+    },
+    "draftNotificationBar": {
+      "draftStatus": "You have {{count}} unsaved/unfinished inputs"
+    },
+    "tabLifeTrack": {
+      "loading": "Loading...",
+      "empty": "No content matching the criteria"
+    },
+    "postCardListingPage": {
+      "header": "Friends' Life Experiences",
+      "headerSayToYou": "Say Something to Me",
+      "empty": "No content"
+    },
+    "postDateRangeSelector": {
+      "header": "Date Filter",
+      "customHeader": "Custom Date Range",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "apply": "Apply",
+      "errorTitle": "Error",
+      "errorMsg": "Start date must be earlier than or equal to end date"
+    },
+    "lifeTrackFilter": {
+      "clear": "Clear",
+      "selectAll": "Select All",
+      "header": "Life Trajectory Tags",
+      "apply": "Apply",
+      "title": "Life Trajectory",
+      "desc": "Turn people and things from different stages of the past into words and pictures. What you record today will become cherished memories for your loved ones."
+    },
+    "postTypeFilter": {
+      "clear": "Clear",
+      "selectAll": "Select All",
+      "header": "Life Moments Tags",
+      "apply": "Apply",
+      "title": "Life Moments"
+    },
+    "postInfoBottomSheet": {
+      "header": "Experience Details",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "weather": "Weather",
+      "participants": "Participants",
+      "location": "Location",
+      "age": "Age",
+      "restaurantName": "Restaurant Name",
+      "foodName": "Food Name",
+      "interest": "Interest",
+      "schoolScore": "School Score",
+      "title": "Title",
+      "content": "Content",
+      "mood": "Mood",
+      "sharedUsers": "Viewable Users",
+      "noSharedUsers": "No users can view at the moment",
+      "whenCanReadThePost": "When can it be read",
+      "readPermission": "Read Permission",
+      "readPermissionDesc": "You can set a reading date. Users with permission can only read after the specified date."
+    },
+    "videoAndImagesField": {
+      "label": "Videos and Images"
+    },
+    "dateRangePicker": {
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "startDateRequired": "Start date is required",
+      "endDateInvalid": "End date cannot be earlier than start date",
+      "startDateInvalid": "Start date cannot be later than end date"
+    },
+    "sliderMotionRateField": {
+      "label": "Mood",
+      "mood": "Mood",
+      "desc": "You can drag left or right to find the mood that matches the event",
+      "veryUnhappy": "Very Unhappy",
+      "calm": "Calm",
+      "veryHappy": "Very Happy"
+    },
+    "textAreaField": {
+      "label": "Details",
+      "placeholder": "Please enter content...",
+      "required": "This field is required",
+      "maxLength": "Cannot exceed {{max}} characters"
+    },
+    "textInputField": {
+      "label": "Title",
+      "placeholder": "Please enter",
+      "required": "This field is required",
+      "maxLength": "Cannot exceed {{max}} characters"
+    },
+    "voiceRecorderField": {
+      "label": "Voice",
+      "recordPermission": "Recording Permission",
+      "recordPermissionMsg": "Please allow the app to use the microphone for recording",
+      "recordFail": "Recording Failed",
+      "recordFailMsg": "Unable to start recording, please try again",
+      "tooShort": "Recording too short",
+      "tooShortMsg": "Please record at least 1 second of audio",
+      "stopFailMsg": "Unable to stop recording, please try again",
+      "discardConfirm": "Discard recording?",
+      "discard": "Discard",
+      "cancel": "Cancel",
+      "audio": "Audio",
+      "tapToStop": "Tap to stop recording",
+      "done": "Done",
+      "tapToRecord": "Tap to record"
+    },
+    "weatherSelector": {
+      "required": "Please select weather",
+      "label": "Weather",
+      "placeholder": "Please select"
+    },
+    "customPostTypeBottomSheet": {
+      "header": "Custom Category",
+      "typeName": "Category Name",
+      "typeDescription": "Description",
+      "placeholder": "Please enter",
+      "createFail": "Failed to create custom category, please try again later",
+      "add": "Add",
+      "edit": "Edit",
+      "loading": "Processing...",
+      "customNameRequired": "Please enter category name"
+    },
+    "postCreateSelectBottomSheet": {
+      "lifeMomentTab": "Life Moments",
+      "lifeTrackTab": "Life Trajectories",
+      "header": "Create Life Experience",
+      "desc": "\"Life's treasures are all here.\" Your life experiences will become treasures for your loved ones."
+    },
+    "lifeMomentSelectionView": {
+      "customType": "Custom Category",
+      "customTypeDesc": "You can create unique categories that suit yourself.",
+      "headerDesc": "Reflect on six months of life and emotion through your Lifeline."
+    },
+    "lifeTrackSelectionView": {
+      "customType": "Custom Category",
+      "customTypeDesc": "You can create unique categories that suit yourself.",
+      "headerDesc": "Turn people and things from different stages of the past into words and pictures. What you record today will become cherished memories for your loved ones."
+    },
+    "voiceMessagePlayer": {
+      "loadFail": "Unable to load audio file",
+      "loadError": "Audio loading error",
+      "playbackFail": "Playback failed",
+      "playbackFailMsg": "Unable to play audio, please try again",
+      "waveformFail": "Waveform rendering failed"
+    },
+    "motionRangeBottomSheet": {
+      "header": "Mood Filter",
+      "veryHappy": "Very Happy",
+      "calm": "Calm",
+      "veryUnhappy": "Very Unhappy",
+      "apply": "Apply"
+    },
+    "filterBar": {
+      "selectDate": "Select Date",
+      "selectEmotion": "Select Emotion",
+      "selectLabel": "Select Tag",
+      "selectContentType": "Select Content Type",
+      "today": "Today",
+      "thisWeek": "This Week",
+      "thisMonth": "This Month",
+      "thisYear": "This Year",
+      "all": "All",
+      "happy": "Happy",
+      "grateful": "Grateful",
+      "sad": "Sad",
+      "angry": "Angry",
+      "surprised": "Surprised",
+      "family": "Family",
+      "work": "Work",
+      "health": "Health",
+      "love": "Love",
+      "friendship": "Friendship",
+      "travel": "Travel",
+      "study": "Study",
+      "image": "Image",
+      "video": "Video",
+      "audio": "Audio",
+      "text": "Text"
+    },
+    "createPost": {
+      "next": "Next",
+      "loading": "Loading...",
+      "add": "Add",
+      "edit": "Edit",
+      "create": "Create",
+      "lifeTrack": "Life Experience",
+      "lifeMoment": "Life Moment",
+      "saveDraftSuccess": "Draft Saved",
+      "saveDraftFail": "Failed to save draft",
+      "weatherOptions": {
+        "sunny": "Sunny",
+        "cloudy": "Cloudy",
+        "overcast": "Overcast",
+        "rainy": "Rainy",
+        "snow": "Snowy",
+        "thunderStorm": "Thunderstorm",
+        "foggy": "Foggy",
+        "hail": "Hail",
+        "windy": "Windy",
+        "blizzard": "Blizzard",
+        "typhoon": "Typhoon"
+      },
+      "from": {
+        "error": "Error",
+        "unKnowErrorMsg": "Unable to load post data, please try again later",
+        "allRequiredFields": "Please make sure all required fields are filled in",
+        "submitFailed": "Submission failed, please try again later.",
+        "invalidFormat": "Invalid format",
+        "section": {
+          "background": "Post Background",
+          "info": "Post Info",
+          "mood": "Mood",
+          "trackMood": "Track Mood",
+          "trackTime": "Track Time",
+          "trackInfo": "Track Info"
+        },
+        "age": {
+          "label": "Age",
+          "placeholder": "Please enter a number"
+        },
+        "participants": {
+          "label": "Participants",
+          "placeholder": "E.g. Anna, Jim"
+        },
+        "location": {
+          "label": "Location",
+          "placeholder": "E.g. Central"
+        },
+        "restaurantName": {
+          "label": "Restaurant Name",
+          "placeholder": "E.g. Starbucks"
+        },
+        "foodName": {
+          "label": "Food Name",
+          "placeholder": "E.g. Pizza"
+        },
+        "academicWorkInterest": {
+          "label": "Academics / Work / Interest",
+          "placeholder": "E.g. Artificial Intelligence"
+        },
+        "schoolScore": {
+          "label": "Score / Achievement / Accomplishment",
+          "placeholder": "E.g. 95"
+        },
+        "whoSadness": {
+          "label": "Who got hurt?",
+          "placeholder": "Please enter"
+        }
+      }
+    },
+    "customLifePostTypeListing": {
+      "header": "Custom Life Moment Category",
+      "lifeTrackHeader": "Custom Life Track Category",
+      "add": "Add",
+      "empty": "No information available",
+      "loading": "Loading...",
+      "loadFail": "Failed to load, please try again",
+      "delete": "Delete",
+      "edit": "Edit",
+      "snackbarAdd": "Added custom category",
+      "editModalTitle": "Edit Category",
+      "editModalName": "Category Name",
+      "editModalDesc": "Description (optional)",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving...",
+      "updateSuccess": "Update successful",
+      "deleteSuccess": "Delete successful",
+      "deleteFail": "Delete failed",
+      "updateFail": "Update failed",
+      "confirmDeleteTitle": "Confirm Delete Custom Category",
+      "confirmDeleteMsg": "Are you sure you want to delete the custom category? This operation will delete all posts belonging to this group and they cannot be recovered.",
+      "error": {
+        "postTypeIsUsed": "This category is in use and cannot be deleted"
+      }
+    },
+    "myDraftList": {
+      "header": "My Drafts",
+      "emptyTitle": "No drafts",
+      "emptyDesc": "When you create content, the system will automatically save drafts. You can come back and continue editing at any time.",
+      "saveDraft": "Save draft?",
+      "draftLimitTitle": "Draft Limit",
+      "draftLimit": "{{type}} reached the 10 drafts limit of this type. Please delete one before saving.",
+      "lifeMoment": "Life Moments",
+      "lifeTrack": "Life Trajectories",
+      "messageToYou": "Message to You"
+    },
+    "lifeFlowSearch": {
+      "recent": "Recent Searches",
+      "clearAll": "Clear All"
+    },
+    "aiFeedback": {
+      "analyzing": "Please wait...",
+      "generateButton": "Souli Whispers 💝 Listen 💞",
+      "error": "An error occurred while analyzing your life experiences. Please try again later.",
+      "consentTitle": "Let Souli listen to your heart",
+      "consentMessage": "Souli (Your AI Companion) wants to listen to your heart and help you see a glimmer of light. To help Souli better understand you, we need to send your post content for system analysis. 💛 Please confirm that the content does not contain passwords, bank accounts, or personal data.",
+      "consentAgree": "I understand and agree, please let Souli help me",
+      "consentDisagree": "I edit first",
+      "rejectedFeedback": "We've detected that your content may involve emotional situations that require more immediate support. Please immediately click the life ring in the bottom right corner to seek professional help and emergency support hotlines.",
+      "hotlineMessage": "Please immediately click the life ring to seek professional help and emergency support hotlines."
+    }
+  },
+  "privacySettings": {
+    "whenCanReadThePost": "Specify Readable Date",
+    "whenCanReadThePostDesc": "You can set a reading date. Users with permission can only read after the specified date.",
+    "whenCanReadThePostError": "Please select a date",
+    "whenCanReadThePostPlaceholder": "Please select",
+    "editTitle": "Edit Life Experience",
+    "createTitle": "Create Life Experience",
+    "loading": "Processing...",
+    "publish": "Publish",
+    "permissionTitle": "Post Viewing Permission Settings",
+    "private": "Private",
+    "privateDesc": "No one but you can read this article",
+    "specificUsers": "Specific users",
+    "specificUsersDesc": "Please add viewing permissions in settings",
+    "userSelector": "Viewable users",
+    "error": "Error",
+    "saveFailed": "Save failed, please try again later",
+    "selectUser": "Please select at least one user"
+  },
+  "sayToYou": {
+    "header": "Say Something to Them",
+    "subtitle": "Delayed Confession, Four Paths of Life",
+    "type": {
+      "THANKS_TO_YOU": {
+        "label": "Thanks to You",
+        "emptyMessage": "Feel awkward to say 'thank you' face to face? Say it here!"
+      },
+      "SORRY": {
+        "label": "Sorry",
+        "emptyMessage": "No courage to say 'sorry' in person? Say it here!"
+      },
+      "HAVE_SOMETHING_TO_TELL_YOU": {
+        "label": "Something to Tell You",
+        "emptyMessage": "Share your innermost thoughts and feelings with the other person"
+      },
+      "GRATEFUL_FOR_YOU": {
+        "label": "Grateful for You",
+        "emptyMessage": "Express gratitude and appreciation for the other person's presence and the impact they have on you"
+      }
+    }
+  },
+  "sayToYouList": {
+    "emptyTitle": "No information available",
+    "emptyDesc": "No information yet, add now!",
+    "add": "Add",
+    "loading": "Loading..."
+  },
+  "tutorial": {
+    "steps": {
+      "1": {
+        "title": "No More Virtual, Be the Real Me",
+        "desc": "In addition to understanding yourself through personality analysis such as 'Enneagram', 'MBTI', etc., you can also understand how your personality, thoughts, and beliefs are shaped from faith, philosophy, people, events, books, etc. No need to pretend or disguise, just be your true self."
+      },
+      "2": {
+        "title": "Record Life Experiences",
+        "desc": "Encourage saving and exploring happiness! No need to pretend, express yourself freely, AI will give you personalized emotional support. 'Life Line' helps you understand your life. You can also share and retrieve bits and pieces of your life trajectory! Your data is absolutely confidential!"
+      },
+      "3": {
+        "title": "Say Something to Them",
+        "desc": "This is your 'delayed confession', 'four paths of life'. You can record things that are hard to say in your heart here. After setting a readable date, the other party will be able to receive your thoughts."
+      },
+      "4": {
+        "title": "Final Chapter and Legacy Arrangements",
+        "desc": "'Talking about life and death is human nature!' You can plan posthumous arrangements, such as organ donation, funeral ceremonies, and even 'Legacy in the World', so that heirs can participate in your life according to your wishes."
+      },
+      "5": {
+        "title": "Family Spiritual Heritage Arrangements",
+        "desc": "'Unlock your heart and pass on your true self!' You can encrypt and preset all the data in this app for your loved ones, so that they can review your thoughts, beliefs, life trajectory, emotional experiences, and heartfelt words from time to time, and understand your wishes for life and death arrangements... Let the real you stay in their hearts forever."
+      }
+    },
+    "next": "Next",
+    "registerOrLogin": "Register / Login"
+  },
+  "home": {
+    "postSection": {
+      "empty": "No posts yet",
+      "emptyDesc": "Invite your friends to share their life moments with you!",
+      "more": "See more"
+    },
+    "aiFeedback": {
+      "header": "My Life Line"
+    }
+  },
+  "datetimePicker": {
+    "title": "Select Date",
+    "confirm": "Confirm",
+    "notSelected": "Not selected"
+  },
+  "permission": {
+    "addUser": {
+      "titleAdd": "Add User",
+      "titleEdit": "Edit User",
+      "fromContact": "From Contacts",
+      "phoneLabel": "Phone Number",
+      "input": "Please enter",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "loading": "Processing...",
+      "add": "Add",
+      "update": "Update",
+      "complete": "Complete",
+      "notRegistered": "This user has not registered Deep Soul",
+      "alreadyInGroup": "This user is already in the group",
+      "validation": {
+        "phonePrefix": {
+          "required": "Country code cannot be empty"
+        },
+        "phoneNumber": {
+          "required": "Phone number cannot be empty"
+        },
+        "firstName": {
+          "required": "First name cannot be empty"
+        },
+        "lastName": {
+          "required": "Last name cannot be empty"
+        }
+      }
+    },
+    "addGroup": {
+      "title": "Add User Group",
+      "editTitle": "Edit User Group",
+      "save": "Save",
+      "groupName": "Group Name",
+      "input": "Please enter",
+      "loading": "Processing...",
+      "add": "Add",
+      "createFail": "Failed to create user group, please try again later",
+      "validation": {
+        "groupName": {
+          "required": "Group name cannot be empty"
+        }
+      }
+    },
+    "contact": {
+      "title": "Select Contact",
+      "search": "Search",
+      "loading": "Loading contacts...",
+      "noPermission": "Contact permission not granted, please allow the app to access your contacts",
+      "notFound": "No matching contacts found",
+      "empty": "No contacts to display",
+      "unknown": "Unknown contact",
+      "error": "Unable to load contacts"
+    },
+    "group": {
+      "addUser": "Add User",
+      "manageUser": "Manage User Groups",
+      "browseUser": "Viewable Users"
+    },
+    "content": {
+      "editTip": "When you edit the view permission list, the system will not send notifications.",
+      "whoCanView": "Who can view this life experience",
+      "selectAll": "Select All"
+    },
+    "user_not_registered": {
+      "info": "Info",
+      "message": "This user has not registered Deep Soul"
+    },
+    "userItem": {
+      "notRegistered": "Not Registered"
+    },
+    "reminder": {
+      "addContact": "Please add contacts in settings"
+    }
+  },
+  "myLifeChart": {
+    "header": "My Life Line",
+    "subtitle": "Life's ups and downs at a glance",
+    "checkMore": "Tap to view details",
+    "empty": "No data",
+    "timeSelector": {
+      "week": "Week",
+      "month": "Month",
+      "year": "Year"
+    },
+    "graph": {
+      "avgTrend": "Average Mood Trend",
+      "happy": "Happy",
+      "calm": "Calm",
+      "unhappy": "Unhappy",
+      "moodRecord": "Mood Record",
+      "mood": "Mood",
+      "avg": "Average",
+      "loading": "Loading..."
+    },
+    "postsBottomSheet": {
+      "title": "{{count}} Life Experiences",
+      "empty": "No life experience at this point",
+      "loading": "Loading..."
+    },
+    "weekdays": {
+      "0": "Sun",
+      "1": "Mon",
+      "2": "Tue",
+      "3": "Wed",
+      "4": "Thu",
+      "5": "Fri",
+      "6": "Sat"
+    }
+  },
+  "indexSection": {
+    "myLifeMoments": "Joy Quest",
+    "sharedLifeMoments": "Friends' Life Experiences",
+    "msgToMe": "Msg to Me"
+  },
+  "login": {
+    "failed": "Login failed",
+    "loginFirst": "Please login first"
+  },
+  "biometric": {
+    "firstTimeEnableTitle": "Biometric authentication",
+    "firstTimeEnableDesc": "Would you like to enable biometric authentication?",
+    "firstTimeEnableEnable": "Enable",
+    "firstTimeEnableCancel": "Cancel",
+    "success": "Enable Success",
+    "error": "Failed to enable biometrics",
+    "deviceNotSupported": "The device does not support biometric login",
+    "noEnrollment": "Please register biometrics (fingerprint or face) in the device settings first",
+    "lockout": "Biometrics has been locked, please try again later or use another login method",
+    "noPasscode": "Please set a password for the device first",
+    "privateKeyNotFound": "Biometric private key is invalid, please re-enable biometrics",
+    "unknownError": "An unknown error occurred, please try again",
+    "verifyFailed": "Verification failed, please try again"
+  },
+  "ashes": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "bankAccount": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "ceremonyPreference": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "coffin": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "confidentialEvent": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "describeYourselfTenSentences": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "enduringPowerOfAttorney": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "epithap": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "favoriteHeadShot": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "funeral": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "goodsDonor": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "inheritor": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "insuranceBeneficiaies": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "lifeInsights": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "loveLeftInTheWorld": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "medicalPreference": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "organsDonor": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "palliativeCare": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed"
+  },
+  "passAwayInfo": {
+    "purchaseSuccess": "Purchase success, waiting for administrator confirmation.",
+    "purchaseFailed": "Purchase failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "submitAlert": "Please consider this action carefully."
+  },
+  "phoneBeneficiaries": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "property": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "safetyDepositBox": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "secretBaseService": {
+    "purchaseSuccess": "Purchase success",
+    "purchaseFailed": "Purchase failed"
+  },
+  "userBeneficiaries": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed"
+  },
+  "userInheritor": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed",
+    "submitAlert": "Please consider this action carefully."
+  },
+  "userTestament": {
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "valueOfLife": {
+    "deleteSuccess": "Delete success",
+    "deleteFailed": "Delete failed",
+    "submitSuccess": "Save success",
+    "submitFailed": "Save failed",
+    "updateSuccess": "Update success",
+    "updateFailed": "Update failed"
+  },
+  "inheritorWaitingForm": {
+    "error": {
+      "title": "Invitation error",
+      "message": "Cannot find invitation information or invitation has expired"
+    },
+    "invitationAlert": "Inheritor Invitation",
+    "invitationAlert2": "{{fullName}} invites you to become a inheritor. Do you want to accept or reject this invitation?",
+    "success": "You have become the inheritor of {{fullName}}'s account",
+    "acceptTitle": "You have become the inheritor of {{fullName}}'s account",
+    "rejectTitle": "You have reject the inheritor of {{fullName}}'s account",
+    "rejectSuccess": "You have successfully rejected {{fullName}}'s invitation",
+    "acceptSuccess": "When the other party unfortunately passes away, you can report back to us and become the account inheritor.",
+    "actionFailed": "Operation failed, please try again later",
+    "expiredMessage": "Invitation has expired",
+    "header": "Inheritor waiting",
+    "WIP": "Waiting",
+    "ACCEPT": "Accept",
+    "REJECT": "Reject",
+    "EXPIRE": "Expired"
+  },
+  "countryCode": {
+    "placeholder": "Search area code"
+  },
+  "adPartner": {
+    "mber_table": {
+      "title": "Mber Table Exquisite Dining Experience",
+      "subtitle": "A Unique Pet-Friendly Feast",
+      "paragraphs": [
+        [
+          {
+            "t": "span",
+            "a": "Join us for a culinary and emotional journey with your furry companion!"
+          }
+        ],
+        [
+          {
+            "t": "span",
+            "a": "In this one-of-a-kind dining experience, you will enjoy:"
+          }
+        ],
+        [
+          {
+            "t": "bold",
+            "a": "Chef-designed dedicated menus for humans & pets:"
+          }
+        ],
+        [
+          {
+            "t": "span",
+            "a": "Fresh, premium ingredients crafted for both flavor and nutrition, ensuring a delightful experience for you and your pet."
+          }
+        ],
+        [
+          {
+            "t": "span",
+            "a": "Expert sommeliers and presenters will guide you through the paired wines and dishes."
+          }
+        ],
+        [{ "t": "bold", "a": "Exclusive Set Menus" }],
+        [
+          { "t": "bold", "a": "Pet Owner's Set" },
+          { "t": "span", "a": " (6 exquisite courses) – Starting at " },
+          { "t": "bold", "a": "HK$680/person" }
+        ],
+        [
+          { "t": "bold", "a": "Pet's Set" },
+          {
+            "t": "span",
+            "a": " (5 gourmet pet-friendly courses) – Starting at "
+          },
+          { "t": "bold", "a": "HK$180/pet" }
+        ],
+        [{ "t": "bold", "a": "Warm & Romantic Ambiance:" }],
+        [
+          {
+            "t": "span",
+            "a": "Thoughtfully decorated venues create a cozy and elegant atmosphere, perfect for bonding with your pet."
+          }
+        ],
+        [
+          {
+            "t": "span",
+            "a": "Mber Table is more than just a meal—it's a celebration of love and companionship."
+          }
+        ],
+        [
+          {
+            "t": "bold",
+            "a": "Limited seats available! Book now for the most memorable dining experience."
+          }
+        ],
+        [
+          {
+            "t": "span",
+            "a": "Locations: Sai Kung / Yuen Long / Tsim Sha Tsui / Kwai Chung / "
+          },
+          { "t": "bold", "a": "Ma On Shan" },
+          {
+            "t": "span",
+            "a": " (Newly added – perfect for water-loving pets!)"
+          }
+        ],
+        [{ "t": "bold", "a": "Pricing:" }],
+        [
+          { "t": "span", "a": "Pet Owner: " },
+          { "t": "bold", "a": "HK$680+" }
+        ],
+        [
+          { "t": "span", "a": "Vegetarian Fine Dining Set (New!): " },
+          { "t": "bold", "a": "HK$680+" }
+        ],
+        [
+          { "t": "span", "a": "Pet: " },
+          { "t": "bold", "a": "HK$180+" }
+        ],
+        [
+          { "t": "bold", "a": "Reservations: " },
+          { "t": "a", "a": "WhatsApp: +852 9267 2636" },
+          { "t": "span", "a": " (Book at least 3 days in advance)" }
+        ],
+        [
+          {
+            "t": "span",
+            "a": "We can't wait to welcome you and your furry friend! 🐾"
+          }
+        ]
+      ]
+    }
+  },
+  "moodSupport": {
+    "externalLink": "Deep Soul Reminders",
+    "title": "We care about you",
+    "message": "Feeling low😞? Don't know what to do? Try talking to them, it should help you.",
+    "getHelp": "Feeling low? Call us now.",
+    "feedback": "When life gets tough, remember Souli is here to give you a hug",
+    "hotlineTitle": "Emotional Support Hotlines",
+    "hotlineSubtitle": "If you need help, please contact these hotlines",
+    "freeHotline": "Free Hotlines",
+    "resourceDatabase": "Mental Health Resources",
+    "showMore": "Show More",
+    "collapse": "Collapse",
+    "disclaimer": "The content of this website is not related to Deep Soul, please be aware."
+  },
+  "appFeedback": {
+    "subject": "Feedback to Deep Soul"
+  }
+}

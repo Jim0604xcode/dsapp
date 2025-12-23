@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "361835723671",
+    "project_id": "deepsoul-dev",
+    "storage_bucket": "deepsoul-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:361835723671:android:8c4702f45482b1d77362d2",
+        "android_client_info": {
+          "package_name": "com.deepsoul.app.development"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD11ATyY9BgNBclHjLa0kcveigCFmmqr4Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

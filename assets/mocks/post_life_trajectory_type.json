@@ -1,0 +1,88 @@
+{
+  "data": {
+    "default_types": [
+      {
+        "type_code": "INFANCY",
+        "zh_hk_type_name": "初生",
+        "zh_hk_type_description": "0-3歲",
+        "en_type_name": "Infancy",
+        "en_type_description": "0-3 years old"
+      },
+      {
+        "type_code": "PRIMARY_SCHOOL",
+        "zh_hk_type_name": "小學",
+        "zh_hk_type_description": "小學1-6",
+        "en_type_name": "Primary School",
+        "en_type_description": "Primary School 1-6"
+      },
+      {
+        "type_code": "SECONDARY_SCHOOL",
+        "zh_hk_type_name": "中學",
+        "zh_hk_type_description": "中學1-7",
+        "en_type_name": "Secondary School",
+        "en_type_description": "Secondary School 1-7"
+      },
+      {
+        "type_code": "UNIVERSITY",
+        "zh_hk_type_name": "大學",
+        "zh_hk_type_description": "1-4",
+        "en_type_name": "University",
+        "en_type_description": "1-4"
+      },
+      {
+        "type_code": "WORK",
+        "zh_hk_type_name": "工作",
+        "zh_hk_type_description": "ZH description [word]",
+        "en_type_name": "Work",
+        "en_type_description": "EN description [word]"
+      },
+      {
+        "type_code": "MARRIAGE",
+        "zh_hk_type_name": "婚姻",
+        "zh_hk_type_description": "ZH description [marriage]",
+        "en_type_name": "Marriage",
+        "en_type_description": "EN description [marriage]"
+      },
+      {
+        "type_code": "CHILDREN",
+        "zh_hk_type_name": "子女",
+        "zh_hk_type_description": "ZH description [children]",
+        "en_type_name": "Children",
+        "en_type_description": "EN description [children]"
+      },
+      {
+        "type_code": "RETIREMENT",
+        "zh_hk_type_name": "退休",
+        "zh_hk_type_description": "ZH description [retirement]",
+        "en_type_name": "Retirement",
+        "en_type_description": "EN description [retirement]"
+      }
+    ],
+    "custom_types": [
+      {
+        "is_life_moment": false,
+        "is_life_trajectory": false,
+        "type_name": "type_name_1",
+        "type_description": "type_description_1",
+        "id": 1,
+        "updated_at": "2025-02-25T16:50:11"
+      },
+      {
+        "is_life_moment": false,
+        "is_life_trajectory": false,
+        "type_name": "type_name_2",
+        "type_description": "type_description_2",
+        "id": 3,
+        "updated_at": "2025-02-26T17:59:15"
+      },
+      {
+        "is_life_moment": false,
+        "is_life_trajectory": false,
+        "type_name": "type_name_1",
+        "type_description": "type_description_1",
+        "id": 4,
+        "updated_at": "2025-02-26T19:28:12"
+      }
+    ]
+  }
+}

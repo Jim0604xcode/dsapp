@@ -1,0 +1,9 @@
+{
+  "NSMicrophoneUsageDescription": "允許 Deep Soul 存取您的麥克風進行語音錄製",
+  "NSFaceIDUsageDescription": "允許 Deep Soul 使用 Face ID 進行安全驗證",
+  "NSPhotoLibraryUsageDescription": "應用程式需要存取您的照片以便與朋友分享",
+  "NSContactsUsageDescription": "允許 Deep Soul 存取您的聯絡人以便使用分享功能",
+  "NSCameraUsageDescription": "允許 Deep Soul 存取您的相機以便拍照",
+  "NSLocationWhenInUseUsageDescription": "允許 Deep Soul 存取您的位置以便使用附近功能",
+  "NSUserTrackingUsageDescription": "此識別碼將用於向您提供個人化廣告"
+}

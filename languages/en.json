@@ -1,0 +1,9 @@
+{
+  "NSMicrophoneUsageDescription": "Allow Deep Soul to access your microphone for voice recordings",
+  "NSFaceIDUsageDescription": "Allow Deep Soul to use Face ID for secure authentication",
+  "NSPhotoLibraryUsageDescription": "The app accesses your photos to let you share them with your friends",
+  "NSContactsUsageDescription": "Allow Deep Soul to access your contacts for sharing features",
+  "NSCameraUsageDescription": "Allow Deep Soul to access your camera for taking photos",
+  "NSLocationWhenInUseUsageDescription": "Allow Deep Soul to access your location for nearby features",
+  "NSUserTrackingUsageDescription": "This identifier will be used to deliver personalized ads to you"
+}

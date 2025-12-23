@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505134238920",
+    "project_id": "deepsoul-staging",
+    "storage_bucket": "deepsoul-staging.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505134238920:android:d336a72c42733acd7769fd",
+        "android_client_info": {
+          "package_name": "com.deepsoul.app.staging"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOjxFY6VJ4Qpi7Iu1av9dIeML1SstGZAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

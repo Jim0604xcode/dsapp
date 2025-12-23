@@ -1,0 +1,108 @@
+{
+  "data": {
+    "default_types": [
+      {
+        "type_code": "SMALL_HAPPINESS",
+        "zh_hk_type_name": "小確幸",
+        "zh_hk_type_description": "用心發現，微小事物亦能帶來滿滿幸福感。",
+        "en_type_name": "Small Happiness",
+        "en_type_description": "“I had a super fragrant coffee today, great!” As long as you discover with your heart, even small things can make you feel full of happiness."
+      },
+      {
+        "type_code": "GRATITUDE",
+        "zh_hk_type_name": "好感恩",
+        "zh_hk_type_description": "記下值得感恩的人事，你會發覺你的生命滿是喜樂！",
+        "en_type_name": "Gratitude",
+        "en_type_description": "Write down the people and things you are grateful for, and you will find that your life is full of joy!"
+      },
+      {
+        "type_code": "SAVING_HAPPINESS",
+        "zh_hk_type_name": "儲蓄快樂",
+        "zh_hk_type_description": "把快樂的事像儲蓄一樣存起來，心靈自然富足又健康！",
+        "en_type_name": "Saving Happiness",
+        "en_type_description": "Save happy things like savings, and your mind will naturally be rich and healthy!"
+      },
+      {
+        "type_code": "PROUD_MOMENTS",
+        "zh_hk_type_name": "驕傲事：學業/工作/興趣",
+        "zh_hk_type_description": "用自己的標準記下驕傲事，時刻給自己鼓勵和加油！",
+        "en_type_name": "Proud Moments: Studies/Work/Interests",
+        "en_type_description": "Record proud moments by your own standards, and always encourage and cheer yourself up!"
+      },
+      {
+        "type_code": "HEALING_SADNESS",
+        "zh_hk_type_name": "憂傷療癒間",
+        "zh_hk_type_description": "唔開心？嚟呢度同AI傾，心情自然靚返晒！",
+        "en_type_name": "Healing Sadness",
+        "en_type_description": "Feeling down? Come here and talk to AI, and your mood will naturally improve!"
+      },
+      {
+        "type_code": "REGRETS",
+        "zh_hk_type_name": "遺憾事",
+        "zh_hk_type_description": "記低錯過事，心釋懷，人健康。",
+        "en_type_name": "Regrets",
+        "en_type_description": "Record missed things, let go, and stay healthy."
+      },
+      {
+        "type_code": "I_WANT_TO_RANT",
+        "zh_hk_type_name": "我要鬧人",
+        "zh_hk_type_description": "「嬲到爆」？唔使忍，呢度盡情發洩！",
+        "en_type_name": "I Want to Rant",
+        "en_type_description": "“Furious”? No need to hold back, vent here to your heart’s content!"
+      },
+      {
+        "type_code": "RANDOM_NOTES",
+        "zh_hk_type_name": "隨心留",
+        "zh_hk_type_description": "每日事多難分類，見乜記乜就好！",
+        "en_type_name": "Random Notes",
+        "en_type_description": "Too many things to categorize every day, just record whatever you see!"
+      },
+      {
+        "type_code": "SPECIAL_JOURNAL",
+        "zh_hk_type_name": "特別日誌",
+        "zh_hk_type_description": "係咪有啲日子對你有特別意義呢？記低特別意義！",
+        "en_type_name": "Special Journal",
+        "en_type_description": "Are there any days that are particularly meaningful to you? Record those special meanings!"
+      },
+      {
+        "type_code": "CHERISHED_ANNIVERSARIES",
+        "zh_hk_type_name": "珍重紀念日",
+        "zh_hk_type_description": "有啲日子真係年年都要慶祝同紀念㗎！",
+        "en_type_name": "Cherished Anniversaries",
+        "en_type_description": "Some days really need to be celebrated and commemorated every year!"
+      },
+      {
+        "type_code": "TRAVEL_SNAPSHOTS",
+        "zh_hk_type_name": "旅遊剪影",
+        "zh_hk_type_description": "記下旅遊經歷，看足跡遍布何方。",
+        "en_type_name": "Travel Snapshots",
+        "en_type_description": "Record travel experiences and see where your footprints have been."
+      },
+      {
+        "type_code": "GOURMET_LIFE",
+        "zh_hk_type_name": "美食人生",
+        "zh_hk_type_description": "係咪次次食飯都要打卡先呢？咁呢度就啱晒你啦！",
+        "en_type_name": "Gourmet Life",
+        "en_type_description": "Do you always need to check in before eating? Then this is perfect for you!"
+      }
+    ],
+    "custom_types": [
+      {
+        "is_life_moment": false,
+        "is_life_trajectory": false,
+        "type_name": "type_name_2",
+        "type_description": "type_description_2",
+        "id": 3,
+        "updated_at": "2025-02-25T12:53:01"
+      },
+      {
+        "is_life_moment": false,
+        "is_life_trajectory": false,
+        "type_name": "type_name_1",
+        "type_description": "type_description_1",
+        "id": 5,
+        "updated_at": "2025-02-25T16:58:05"
+      }
+    ]
+  }
+}
